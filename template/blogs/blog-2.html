@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>راهنمای انتخاب فرش مناسب | تب فرش</title>
+    
+    
+    <link href="../../bootstrap-5.3.3-dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- css link -->
+    <link rel="stylesheet" href="../../static css/style.css">
+    <link rel="stylesheet" href="../../static css/landing.css">
+    <link rel="stylesheet" href="../../static css/blogs.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&display=swap" rel="stylesheet" />
+
+
+</head>
+<body>
+
+<!-- ============================================ -->
+<!-- TOPBAR -->
+<!-- ============================================ -->
+<div class="topbar">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-4 col-md-5 d-none d-md-block">
+                <div class="topbar-slogan">
+                    <i class="fas fa-rug text-warning ms-2"></i>
+                    <span>«هر گام، یک اثر هنری است»</span>
+                </div>
+            </div>
+            <div class="col-lg-5 col-md-7 d-none d-md-block">
+                <div class="topbar-info d-flex justify-content-end justify-content-lg-center gap-4">
+                    <span>
+                        <i class="fas fa-phone-alt text-warning"></i> 
+                        <a href="tel:9372108005">۹۳۷۲۱۰۸۰۰۵</a>
+                    </span>
+                    <span>
+                        <i class="fas fa-envelope text-warning"></i> 
+                        <a href="mailto:AzarYazdan@gmail.com">AzarYazdan@gmail.com</a>
+                    </span>
+                </div>
+            </div>
+            <div class="col-lg-3 col-12">
+                <div class="topbar-social d-flex justify-content-lg-end justify-content-center gap-2">
+                    <a href="#" aria-label="اینستاگرام"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="تلگرام"><i class="fab fa-telegram-plane"></i></a>
+                    <a href="#" aria-label="واتساپ"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="نامه"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ============================================ -->
+<!-- HEADER / NAVBAR -->
+<!-- ============================================ -->
+<header class="main-header">
+    <div class="container">
+        <nav class="navbar py-2">
+            <div class="navbar-inner">
+                
+                <!-- ===== سمت چپ: همبرگر (موبایل) ===== -->
+                <div class="navbar-left">
+                    <button class="hamburger-btn" type="button" onclick="toggleSideMenu()">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+
+                <!-- ===== وسط: لوگو ===== -->
+                <div class="navbar-center">
+                    <a class="navbar-brand logo" href="index.html">
+                        <img src="../../image/domingo_1778753206621.webp" alt="تب فرش" />
+                    </a>
+                </div>
+
+                <!-- ===== ناوبری دسکتاپ (وسط) ===== -->
+                <div class="desktop-nav">
+                    <ul class="menu">
+                        <li><a href="index.html" class="">خانه</a></li>
+
+
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="contact.html">تماس با ما</a></li>
+                        <li><a href="products.html">محصولات</a></li>
+                    </ul>
+                </div>
+
+                <!-- ===== سمت راست: آیکون‌ها ===== -->
+                <div class="navbar-right">
+                    <button class="header-btn" onclick="goToProducts()" title="جستجو">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="header-btn" onclick="openModal('authModal')" title="ورود / ثبت نام">
+                        <i class="fas fa-user"></i>
+                    </button>
+                    <button class="header-btn" onclick="openModal('cartModal')" title="سبد خرید">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="badge">0</span>
+                    </button>
+                </div>
+
+            </div>
+        </nav>
+    </div>
+</header>
+
+<!-- ============================================ -->
+<!-- OVERLAY -->
+<!-- ============================================ -->
+<div id="sideOverlay" onclick="closeSideMenu()"></div>
+
+<!-- ============================================ -->
+<!-- SIDEBAR -->
+<!-- ============================================ -->
+<aside id="sidePanel" aria-hidden="true">
+    <button class="panel-close-btn" onclick="closeSideMenu()">
+        <i class="fas fa-times"></i>
+    </button>
+    <ul class="menu">
+        <li><a href="index.html" class="">خانه</a></li>
+
+
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+    </ul>
+</aside>
+
+<!-- ============================================ -->
+<!-- OVERLAY -->
+<!-- ============================================ -->
+<div id="sideOverlay" onclick="closeSideMenu()"></div>
+
+<!-- ============================================ -->
+<!-- SIDEBAR -->
+<!-- ============================================ -->
+<aside id="sidePanel" aria-hidden="true">
+    <button class="panel-close-btn" onclick="closeSideMenu()">
+        <i class="fas fa-times"></i>
+    </button>
+    <ul class="menu">
+        <li><a href="index.html" class="">خانه</a></li>
+
+        </li>
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+    </ul>
+</aside>   
+
+
+<div class="modal fade" id="chatModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white border-0">
+                <div class="d-flex align-items-center gap-2">
+                    <div class="bg-white rounded-circle p-2">
+                        <i class="fas fa-headset text-danger"></i>
+                    </div>
+                    <div>
+                        <h5 class="modal-title fw-bold">پشتیبانی آنلاین</h5>
+                        <small class="text-white-50">پاسخگویی سریع</small>
+                    </div>
+                </div>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-0">
+                <!-- Chat Messages -->
+                <div id="chatMessages" class="p-3" style="height: 350px; overflow-y: auto; background: #f8f9fa;">
+                    <div class="d-flex mb-3">
+                        <div class="bg-white p-3 rounded-3 shadow-sm" style="max-width: 75%; border-right: 3px solid var(--primary-red);">
+                            <div class="d-flex align-items-center gap-2 mb-1">
+                                <span class="badge bg-danger">پشتیبان</span>
+                                <small class="text-muted">۱۰:۳۰</small>
+                            </div>
+                            <p class="mb-0">سلام! چطور می‌توانم به شما کمک کنم؟</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-3 justify-content-end">
+                        <div class="bg-danger text-white p-3 rounded-3 shadow-sm" style="max-width: 75%; border-left: 3px solid #7a2020;">
+                            <div class="d-flex align-items-center gap-2 mb-1 justify-content-end">
+                                <small class="text-white-50">۱۰:۳۲</small>
+                                <span class="badge bg-light text-dark">شما</span>
+                            </div>
+                            <p class="mb-0">سلام، قیمت فرش ابریشمی چقدر است؟</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-3">
+                        <div class="bg-white p-3 rounded-3 shadow-sm" style="max-width: 75%; border-right: 3px solid var(--primary-red);">
+                            <div class="d-flex align-items-center gap-2 mb-1">
+                                <span class="badge bg-danger">پشتیبان</span>
+                                <small class="text-muted">۱۰:۳۳</small>
+                            </div>
+                            <p class="mb-0">فرش‌های ابریشمی ما از ۱۲ میلیون تومان شروع می‌شوند. <br />آیا می‌خواهید محصولات را ببینید؟</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Chat Input -->
+                <div class="p-3 border-top bg-white">
+                    <div class="d-flex gap-2">
+                        <input type="text" id="chatInput" class="form-control" placeholder="پیام خود را بنویسید..." 
+                               onkeypress="if(event.key === 'Enter') sendChatMessage()" />
+                        <button class="btn btn-danger px-4" onclick="sendChatMessage()">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <div class="d-flex gap-2 mt-2 flex-nowrap">
+                        <button class="btn btn-sm btn-outline-secondary" onclick="quickReply('قیمت')">قیمت</button>
+                        <button class="btn btn-sm btn-outline-secondary" onclick="quickReply('محصولات')">محصولات</button>
+                        <button class="btn btn-sm btn-outline-secondary" onclick="quickReply('ارسال')">ارسال</button>
+                        <button class="btn btn-sm btn-outline-secondary" onclick="quickReply('تخفیف')">تخفیف</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- main -->
+<!-- ________________________________________________________________ -->
+
+    <!-- ============================================ -->
+    <!-- HERO -->
+    <!-- ============================================ -->
+
+
+    <!-- ============================================ -->
+    <!-- HERO -->
+    <!-- ============================================ -->
+    <section class="hero ">
+        <div class="hero-bg-pattern"></div>
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+
+        <div class="container mt-lg-5">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-7">
+                    <div class="hero-card p-4 p-md-5">
+                        <span class="tag"><i class="fa-solid fa-star ms-1"></i> آموزش تخصصی</span>
+                        <h1>تفاوت <span>تابلوفرش دستباف</span> و <span>ماشینی</span> چیست؟</h1>
+                        <p>
+                            اگر می‌خواهید یک تابلوفرش ارزشمند انتخاب کنید، باید تفاوت طرح، نخ، بافت و قیمت این دو نوع را بدانید. 
+                            در این مقاله به بررسی کامل این دو نوع تابلوفرش می‌پردازیم تا بتوانید بهترین انتخاب را داشته باشید.
+                        </p>
+                        <div class="meta">
+                            <span><i class="fa-regular fa-user ms-1"></i> سارا احمدی</span>
+                            <span><i class="fa-regular fa-calendar ms-1"></i> ۱۸ فروردین ۱۴۰۵</span>
+                            <span><i class="fa-regular fa-clock ms-1"></i> ۱۰ دقیقه مطالعه</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="hero-image">
+                        <img src="../../image/Distinguish-machine-made-pictorial-carpet-from-handmade.jpg" alt="تفاوت تابلوفرش دستباف و ماشینی" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- CONTENT -->
+    <!-- ============================================ -->
+    <section class="content-wrap pb-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <div class="main-card">
+                        <h2 class="section-title">تابلوفرش دستباف در مقابل ماشینی</h2>
+                        <p>
+                            تابلوفرش‌ها یکی از زیباترین و ارزشمندترین عناصر دکوراسیون داخلی هستند. اما آیا می‌دانید تفاوت بین تابلوفرش دستباف و ماشینی چیست؟ 
+                            در این مقاله به بررسی کامل این دو نوع تابلوفرش می‌پردازیم تا بتوانید بر اساس نیاز و بودجه خود، بهترین انتخاب را داشته باشید.
+                        </p>
+
+                        <div class="info-box">
+                            <h4 class="mb-3"><i class="fa-solid fa-lightbulb"></i> نکته مهم</h4>
+                            <p class="mb-0">
+                                تابلوفرش دستباف یک اثر هنری منحصربه‌فرد است، در حالی که تابلوفرش ماشینی با تکنولوژی روز تولید می‌شود. 
+                                هر کدام مزایا و معایب خاص خود را دارند.
+                            </p>
+                        </div>
+
+                        <h3 class="section-title mt-4">۱. تابلوفرش دستباف چیست؟</h3>
+                        <p>
+                            تابلوفرش دستباف، اثری هنری است که توسط بافندگان ماهر با استفاده از نخ‌های مرغوب و به صورت کاملاً دستی بافته می‌شود. 
+                            هر تابلوفرش دستباف، یک اثر منحصربه‌فرد است و هیچ دو تابلوفرشی کاملاً شبیه هم نیستند.
+                        </p>
+
+                        <h3 class="section-title mt-4">۲. تابلوفرش ماشینی چیست؟</h3>
+                        <p>
+                            تابلوفرش ماشینی با استفاده از دستگاه‌های پیشرفته و تکنولوژی روز تولید می‌شود. 
+                            این نوع تابلوفرش‌ها تنوع بالایی در طرح و رنگ دارند و قیمت‌های مناسب‌تری نسبت به نوع دستباف دارند.
+                        </p>
+
+                        <h3 class="section-title mt-4">۳. مقایسه دقیق</h3>
+
+                        <h4>۳-۱. کیفیت و دوام</h4>
+                        <ul>
+                            <li><strong>دستباف:</strong> دوام بسیار بالا، با مراقبت مناسب تا چندین نسل ماندگار است.</li>
+                            <li><strong>ماشینی:</strong> دوام خوب، اما نسبت به دستباف عمر کمتری دارد.</li>
+                        </ul>
+
+                        <h4>۳-۲. قیمت</h4>
+                        <ul>
+                            <li><strong>دستباف:</strong> قیمت بالا، به دلیل زمان و مهارت بافت.</li>
+                            <li><strong>ماشینی:</strong> قیمت مناسب‌تر و اقتصادی‌تر.</li>
+                        </ul>
+
+                        <h4>۳-۳. ارزش هنری</h4>
+                        <ul>
+                            <li><strong>دستباف:</strong> ارزش هنری بالا، سرمایه‌گذاری بلندمدت.</li>
+                            <li><strong>ماشینی:</strong> ارزش هنری متوسط، بیشتر جنبه تزئینی دارد.</li>
+                        </ul>
+
+                        <div class="info-box">
+                            <h4 class="mb-3"><i class="fa-solid fa-check-circle"></i> جدول مقایسه</h4>
+                            <div class="table-responsive">
+                                <table class="table table-bordered">
+                                    <thead class="table-danger">
+                                        <tr>
+                                            <th>ویژگی</th>
+                                            <th>دستباف</th>
+                                            <th>ماشینی</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>دوام</td>
+                                            <td>⭐⭐⭐⭐⭐</td>
+                                            <td>⭐⭐⭐</td>
+                                        </tr>
+                                        <tr>
+                                            <td>قیمت</td>
+                                            <td>⭐⭐⭐⭐⭐</td>
+                                            <td>⭐⭐</td>
+                                        </tr>
+                                        <tr>
+                                            <td>ارزش هنری</td>
+                                            <td>⭐⭐⭐⭐⭐</td>
+                                            <td>⭐⭐⭐</td>
+                                        </tr>
+                                        <tr>
+                                            <td>تنوع طرح</td>
+                                            <td>⭐⭐⭐</td>
+                                            <td>⭐⭐⭐⭐⭐</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <h3 class="section-title mt-4">۴. کدام را انتخاب کنیم؟</h3>
+                        <p>
+                            انتخاب بین تابلوفرش دستباف و ماشینی به عوامل مختلفی بستگی دارد:
+                        </p>
+                        <ul>
+                            <li>اگر به دنبال <strong>سرمایه‌گذاری هنری</strong> هستید، تابلوفرش دستباف را انتخاب کنید.</li>
+                            <li>اگر <strong>بودجه محدودی</strong> دارید، تابلوفرش ماشینی گزینه مناسبی است.</li>
+                            <li>اگر <strong>تنوع طرح و رنگ</strong> برایتان مهم است، ماشینی انتخاب بهتری است.</li>
+                            <li>اگر <strong>ارزش هنری و اصالت</strong> برایتان اولویت دارد، دستباف را انتخاب کنید.</li>
+                        </ul>
+
+                        <div class="info-box">
+                            <h4 class="mb-3"><i class="fa-solid fa-exclamation-triangle text-warning"></i> نکته مهم</h4>
+                            <p class="mb-0">
+                                همیشه از مراکز معتبر خرید کنید و برای تابلوفرش دستباف، گواهی اصالت درخواست کنید.
+                            </p>
+                        </div>
+
+                        <!-- Author -->
+                        <div class="author-box mt-5">
+                            <img src="../../image/0734d82c-f10f-4032-b0dd-010d55100683.png" alt="سارا احمدی" />
+                            <div>
+                                <h5 class="mb-1 fw-bold">سارا احمدی</h5>
+                                <span class="author-role" style="color: var(--primary-red); font-size: 0.85rem; font-weight: 600;">طراح فرش و تابلوفرش</span>
+                                <p class="mb-0">سارا احمدی با بیش از ۱۲ سال تجربه در طراحی فرش و تابلوفرش، همواره به دنبال ترکیب هنر سنتی با طراحی مدرن است.</p>
+                            </div>
+                        </div>
+
+                        <!-- Comments -->
+                        <div class="mt-5">
+                            <h3 class="section-title">نظرات کاربران</h3>
+
+                            <div class="comment-card">
+                                <div class="d-flex justify-content-between">
+                                    <strong>محمد رضایی</strong>
+                                    <small>۳ روز پیش</small>
+                                </div>
+                                <p class="mb-0 mt-2">مقاله خیلی خوبی بود. من دقیقاً به دنبال تفاوت این دو بودم تا تصمیم بهتری بگیرم.</p>
+                            </div>
+
+                            <div class="comment-card">
+                                <div class="d-flex justify-content-between">
+                                    <strong>زهرا کریمی</strong>
+                                    <small>۲ روز پیش</small>
+                                </div>
+                                <p class="mb-0 mt-2">جدول مقایسه خیلی عالی بود. الان بهتر می‌تونم انتخاب کنم.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="sidebar-card">
+                        <h5><i class="fas fa-tags"></i> دسته‌بندی‌ها</h5>
+                        <div class="category-list">
+                            <a href="#"><i class="fa-solid fa-couch ms-2"></i> دکوراسیون منزل</a>
+                            <a href="#"><i class="fa-solid fa-rug ms-2"></i> فرش و قالی</a>
+                            <a href="#"><i class="fa-solid fa-lightbulb ms-2"></i> ایده‌های چیدمان</a>
+                            <a href="#"><i class="fa-solid fa-house ms-2"></i> طراحی داخلی</a>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h5><i class="fas fa-fire"></i> مطالب پیشنهادی</h5>
+                        <div class="mb-3">
+                            <span class="badge-soft">جدید</span>
+                            <p class="mt-2 mb-0 fw-bold">چطور رنگ فرش را با مبل ست کنیم؟</p>
+                        </div>
+                        <div class="mb-3">
+                            <span class="badge-soft">پربازدید</span>
+                            <p class="mt-2 mb-0 fw-bold">بهترین فرش برای خانه‌های کوچک</p>
+                        </div>
+                        <div>
+                            <span class="badge-soft">آموزشی</span>
+                            <p class="mt-2 mb-0 fw-bold">راهنمای انتخاب فرش ماشینی و دستباف</p>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card text-center">
+                        <h5><i class="fas fa-envelope"></i> عضویت در خبرنامه</h5>
+                        <p class="text-muted" style="font-size: 0.9rem;">برای دریافت جدیدترین مطالب دکوراسیون، ایمیلت را ثبت کن.</p>
+                        <input type="email" class="form-control mb-3" placeholder="ایمیل شما" />
+                        <button class="btn-newsletter">عضویت</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+   <div class="back-btn-container container">
+
+    <button class="btn-back me-0 me-xl-5" onclick="history.back()">
+    <i class="fas fa-arrow-right"></i>
+    <span>بازگشت</span>
+</button>
+  </div>
+    </section>
+
+
+    <!-- ============================================ -->
+    <!-- CONTACT WIDGET -->
+    <!-- ============================================ -->
+<button class="fixed-btn-custom top-btn" onclick="scrollToTop()">
+    <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- دکمه چت آنلاین شناور -->
+<button class="fixed-btn-custom chat-btn" onclick="openModal('chatModal')" title="چت آنلاین">
+    <i class="fas fa-headset"></i>
+</button>
+
+<!-- دکمه چت آنلاین با استایل ویجت (اختیاری) -->
+<button class="contact-widget" style="border: none; cursor: pointer;">
+    <span class="widget-icon">
+        <i class="fas fa-headset"></i>
+    </span>
+    <span class="widget-text"><a href="contact.html">ارتباط با ما</a></span>
+</button>
+    
+
+    <!-- ============================================ -->
+    <!-- FOOTER -->
+<footer class="lux-footer row">
+  <div class="footer-bg">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="footer-inner d-flex row ">
+    <div class="footer-brand col-12 col-sm-5 col-lg-3 order-sm-1 order-lg-1 text-center text-lg-end">
+      <h2>فرش و تابلوفرش اصیل</h2>
+      <p>
+        زیبایی خانه با انتخابی اصیل معنا پیدا می‌کند.  
+        ما با ارائه فرش‌ها و تابلوفرش‌های خاص، خانه شما را گرم‌تر و چشم‌نوازتر می‌کنیم.
+      </p>
+
+       <div class="footer-social d-flex justify-content-center justify-content-lg-start">
+        <a href="#"><img src="../icon/bxl-facebok.svg" alt=""><i class="fab fa-instagram"></i></a>
+        <a href="#"><img src="../icon/bxl-instgram (1).svg" alt=""><i class="fab fa-telegram-plane"></i></a>
+        <a href="#"><img src="../icon/bxl-telgram.svg" alt=""><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><img src="../icon/bxl-whtsapp.svg" alt=""><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-links col-12 col-sm-5 col-lg-2 order-sm-3 order-lg-2 text-center text-lg-end">
+      <h3>دسترسی سریع</h3>
+      <ul>
+        <li>
+          <a href="index.html">خانه <span class="arrow">→</span></a>
+        </li>
+        <li>
+          <a href="products.html">محصولات <span class="arrow">→</span></a>
+        </li>
+        <li>
+          <a href="blog.html">وبلاگ <span class="arrow">→</span></a>
+        </li>
+        <li>
+          <a href="about.html">درباره ما <span class="arrow">→</span></a>
+        </li>
+        <li>
+          <a href="contact.html">تماس با ما <span class="arrow">→</span></a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="footer-links col-12 col-sm-5 col-lg-2 order-sm-4 order-lg-3 text-center text-lg-end ">
+      <h3>خدمات ما</h3>
+      <ul>
+        <li><a href="#">مشاوره خرید <span class="arrow">→</span></a></li>
+        <li><a href="#">انتخاب فرش مناسب <span class="arrow">→</span></a></li>
+        <li><a href="#">تابلوفرش سفارشی <span class="arrow">→</span></a></li>
+        <li><a href="#">ارسال سریع <span class="arrow">→</span></a></li>
+        <li><a href="#">پشتیبانی مشتریان <span class="arrow">→</span></a></li>
+      </ul>
+    </div>
+
+    <div class="footer-news col-12 col-sm-5 col-lg-3 order-sm-2 order-lg-4 text-center text-lg-end">
+      <h3>خبرنامه</h3>
+      <p>برای دریافت جدیدترین محصولات و پیشنهادهای ویژه، ایمیل خود را ثبت کنید.</p>
+      <form class="newsletter-form d-flex justify-content-center justify-content-lg-start">
+        <input type="email" placeholder="ایمیل شما">
+        <button type="submit">عضویت</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 - تمامی حقوق برای فرش و تابلوفرش اصیل محفوظ است.</p>
+  </div>
+</footer>
+    <!-- ============================================ -->
+    <!-- MODALS -->
+    <!-- ============================================ -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('cartModal')">&times;</span>
+            <h2>سبد خرید</h2>
+            <p>محصولی در سبد خرید شما وجود ندارد.</p>
+        </div>
+    </div>
+
+    <div class="modal" id="authModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('authModal')">&times;</span>
+            <div class="tabs">
+                <button onclick="showTab('loginForm')">ورود</button>
+                <button onclick="showTab('registerForm')">ثبت‌نام</button>
+            </div>
+            <form id="loginForm" class="auth-form">
+                <h2>ورود</h2>
+                <input type="text" placeholder="شماره موبایل یا ایمیل" />
+                <input type="password" placeholder="رمز عبور" />
+                <button class="btn" type="submit">ورود</button>
+            </form>
+            <form id="registerForm" class="auth-form hidden">
+                <h2>ثبت‌نام</h2>
+                <input type="text" placeholder="نام و نام خانوادگی" />
+                <input type="text" placeholder="شماره موبایل" />
+                <input type="password" placeholder="رمز عبور" />
+                <button class="btn" type="submit">ثبت‌نام</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="supportModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('supportModal')">&times;</span>
+            <h2>پشتیبانی آنلاین</h2>
+            <form class="auth-form">
+                <input type="text" placeholder="نام شما" />
+                <textarea placeholder="پیام شما"></textarea>
+                <button class="btn" type="submit">ارسال پیام</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- SCRIPTS -->
+    <!-- ============================================ -->
+    <script src="../../bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../static js/landing.js"></script>
+    <script src="../../static js/script.js"></script></body>
+</html>

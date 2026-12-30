@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>گالری فرش و تابلو | صفحه اصلی</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="../bootstrap-5.3.3-dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- css link -->
+    <link rel="stylesheet" href="../static css/style.css">
+    <link rel="stylesheet" href="../static css/landing.css">
+    <link rel="stylesheet" href="../static css/about.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&display=swap" rel="stylesheet" />
+      <style>
+        /* ============================================ */
+        /* DISCOUNT PAGE - استایل اختصاصی */
+        /* ============================================ */
+
+        :root {
+            --primary-red: #9C2A2A;
+            --primary-red-dark: #7a2020;
+            --primary-dark: #111827;
+            --primary-dark-light: #1a2332;
+            --primary-light: #f5f7fb;
+            --gold: #f59e0b;
+            --gold-light: #fbbf24;
+            --white: #ffffff;
+            --shadow-sm: 0 2px 8px rgba(17, 24, 39, 0.06);
+            --shadow-md: 0 4px 16px rgba(17, 24, 39, 0.08);
+            --shadow-lg: 0 8px 32px rgba(17, 24, 39, 0.12);
+            --shadow-xl: 0 12px 48px rgba(17, 24, 39, 0.15);
+            --shadow-red: 0 8px 32px rgba(156, 42, 42, 0.25);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Vazirmatn', 'Tahoma', sans-serif;
+            background: var(--primary-light);
+            color: var(--primary-dark);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        /* ============================================ */
+        /* HERO */
+        /* ============================================ */
+        .discount-hero {
+            position: relative;
+            padding: 60px 0 40px;
+            background: linear-gradient(160deg, var(--primary-dark) 0%, #0d1420 50%, var(--primary-dark-light) 100%);
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+        .discount-hero .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(156, 42, 42, 0.12), transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(251, 191, 36, 0.06), transparent 50%);
+        }
+
+        .discount-hero .hero-shape {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: 0;
+            animation: heroFloat 8s ease-in-out infinite alternate;
+        }
+
+        .discount-hero .hero-shape-1 {
+            width: 300px;
+            height: 300px;
+            background: rgba(156, 42, 42, 0.10);
+            top: -80px;
+            right: -50px;
+        }
+
+        .discount-hero .hero-shape-2 {
+            width: 250px;
+            height: 250px;
+            background: rgba(251, 191, 36, 0.05);
+            bottom: -80px;
+            left: -50px;
+            animation-delay: 3s;
+        }
+
+        @keyframes heroFloat {
+            0% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(30px, -30px) scale(1.1); }
+            100% { transform: translate(-20px, 20px) scale(0.9); }
+        }
+
+        .discount-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .discount-hero .hero-badge {
+            display: inline-block;
+            padding: 6px 22px;
+            border-radius: 50px;
+            background: rgba(156, 42, 42, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            color: var(--gold-light);
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 14px;
+            backdrop-filter: blur(10px);
+        }
+
+        .discount-hero .hero-badge i {
+            margin-left: 6px;
+        }
+
+        .discount-hero h1 {
+            font-size: 2.8rem;
+            font-weight: 900;
+            color: var(--white);
+            line-height: 1.2;
+            margin-bottom: 10px;
+        }
+
+        .discount-hero h1 span {
+            background: linear-gradient(135deg, var(--gold-light), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .discount-hero p {
+            font-size: 1.05rem;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 550px;
+            margin: 0 auto;
+            line-height: 1.9;
+        }
+
+        /* ============================================ */
+        /* DISCOUNT SECTION */
+        /* ============================================ */
+        .discount-section {
+            padding: 50px 0 60px;
+            background: var(--primary-light);
+            position: relative;
+        }
+
+        /* ===== PRODUCT CARD ===== */
+        .discount-card {
+            background: var(--white);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 1px solid rgba(156, 42, 42, 0.04);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .discount-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: var(--shadow-xl);
+            border-color: var(--primary-red);
+        }
+
+        /* ===== Image ===== */
+        .discount-card .card-image {
+            position: relative;
+            overflow: hidden;
+            height: 260px;
+            background: var(--primary-light);
+        }
+
+        .discount-card .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .discount-card:hover .card-image img {
+            transform: scale(1.06);
+        }
+
+        /* ===== Discount Badge ===== */
+        .discount-badge {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            padding: 8px 20px;
+            border-radius: 50px;
+            background: linear-gradient(135deg, var(--primary-red), var(--gold));
+            color: var(--white);
+            font-size: 1rem;
+            font-weight: 800;
+            box-shadow: 0 8px 25px rgba(156, 42, 42, 0.3);
+            z-index: 2;
+            border: 2px solid rgba(255, 255, 255, 0.15);
+            animation: badgePulse 2s ease-in-out infinite;
+        }
+
+        @keyframes badgePulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 8px 25px rgba(156, 42, 42, 0.3); }
+            50% { transform: scale(1.05); box-shadow: 0 12px 35px rgba(156, 42, 42, 0.5); }
+        }
+
+        /* ===== Stock Badge ===== */
+        .stock-badge {
+            position: absolute;
+            bottom: 16px;
+            right: 16px;
+            padding: 4px 14px;
+            border-radius: 50px;
+            background: rgba(17, 24, 39, 0.6);
+            backdrop-filter: blur(10px);
+            color: var(--white);
+            font-size: 0.75rem;
+            font-weight: 600;
+            z-index: 2;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .stock-badge i {
+            margin-left: 4px;
+            color: #4ade80;
+        }
+
+        /* ===== Card Body ===== */
+        .discount-card .card-body {
+            padding: 22px 24px 24px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .discount-card .card-body .card-category {
+            font-size: 0.7rem;
+            color: var(--primary-red);
+            font-weight: 600;
+            background: rgba(156, 42, 42, 0.06);
+            padding: 2px 14px;
+            border-radius: 50px;
+            display: inline-block;
+            width: fit-content;
+            margin-bottom: 4px;
+        }
+
+        .discount-card .card-body h3 {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 4px;
+        }
+
+        .discount-card .card-body .desc {
+            color: var(--gray-500);
+            font-size: 0.9rem;
+            line-height: 1.8;
+            flex: 1;
+            margin-bottom: 12px;
+        }
+
+        /* ===== Price ===== */
+        .discount-card .price-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding-top: 12px;
+            border-top: 1px solid rgba(17, 24, 39, 0.04);
+        }
+
+        .discount-card .price-row .price-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .discount-card .price-row .old-price {
+            color: var(--gray-400);
+            font-size: 0.85rem;
+            text-decoration: line-through;
+        }
+
+        .discount-card .price-row .new-price {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--primary-red);
+        }
+
+        .discount-card .price-row .new-price .currency {
+            font-size: 0.8rem;
+            color: var(--gray-400);
+            font-weight: 400;
+        }
+
+        /* ===== Button ===== */
+        .discount-card .btn-add {
+            padding: 10px 24px;
+            border-radius: 14px;
+            border: none;
+            background: linear-gradient(135deg, var(--primary-red), var(--primary-red-dark));
+            color: var(--white);
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'Vazirmatn', sans-serif;
+            box-shadow: var(--shadow-red);
+            white-space: nowrap;
+        }
+
+        .discount-card .btn-add:hover {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 12px 40px rgba(156, 42, 42, 0.35);
+        }
+
+        .discount-card .btn-add i {
+            transition: transform 0.3s ease;
+        }
+
+        .discount-card .btn-add:hover i {
+            transform: translateX(-4px);
+        }
+
+        .discount-card .btn-add.added {
+            background: #16a34a;
+            box-shadow: 0 8px 30px rgba(22, 163, 74, 0.3);
+        }
+
+        .discount-card .btn-add.added i {
+            animation: checkPop 0.4s ease;
+        }
+
+        @keyframes checkPop {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.4); }
+            100% { transform: scale(1); }
+        }
+
+        /* ============================================ */
+        /* TIMER SECTION */
+        /* ============================================ */
+        .timer-section {
+            padding: 30px 0 0;
+            text-align: center;
+        }
+
+        .timer-box {
+            display: inline-flex;
+            align-items: center;
+            gap: 14px;
+            padding: 12px 28px;
+            border-radius: 50px;
+            background: var(--white);
+            box-shadow: var(--shadow-md);
+            border: 1px solid rgba(156, 42, 42, 0.04);
+        }
+
+        .timer-box .timer-icon {
+            color: var(--primary-red);
+            font-size: 1.2rem;
+        }
+
+        .timer-box .timer-label {
+            color: var(--gray-500);
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .timer-box .timer-display {
+            font-size: 1.4rem;
+            font-weight: 900;
+            color: var(--primary-red);
+            font-variant-numeric: tabular-nums;
+            direction: ltr;
+        }
+
+        /* ============================================ */
+        /* RESPONSIVE */
+        /* ============================================ */
+        @media (max-width: 992px) {
+            .discount-hero h1 { font-size: 2.2rem; }
+            .discount-card .card-image { height: 220px; }
+        }
+
+        @media (max-width: 768px) {
+            .discount-hero { padding: 40px 0 30px; }
+            .discount-hero h1 { font-size: 1.8rem; }
+            .discount-card .card-image { height: 200px; }
+            .discount-card .card-body { padding: 18px 18px 20px; }
+            .discount-card .card-body h3 { font-size: 1rem; }
+            .discount-card .price-row .new-price { font-size: 1.2rem; }
+            .discount-badge { font-size: 0.85rem; padding: 6px 16px; }
+            .timer-box { padding: 10px 20px; gap: 10px; }
+            .timer-box .timer-display { font-size: 1.1rem; }
+        }
+
+        @media (max-width: 576px) {
+            .discount-hero h1 { font-size: 1.4rem; }
+            .discount-hero .hero-badge { font-size: 0.7rem; padding: 4px 14px; }
+            .discount-card .card-image { height: 170px; }
+            .discount-card .price-row { flex-direction: column; align-items: stretch; }
+            .discount-card .btn-add { width: 100%; justify-content: center; }
+            .discount-badge { font-size: 0.75rem; padding: 4px 14px; top: 12px; right: 12px; }
+            .timer-box { flex-wrap: wrap; justify-content: center; }
+            .timer-box .timer-label { font-size: 0.75rem; }
+            .timer-box .timer-display { font-size: 0.95rem; }
+        }
+    </style>
+</head>
+<body>
+<!-- ============================================ -->
+<!-- TOPBAR -->
+<!-- ============================================ -->
+<div class="topbar">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-4 col-md-5 d-none d-md-block">
+                <div class="topbar-slogan">
+                    <i class="fas fa-rug text-warning ms-2"></i>
+                    <span>«هر گام، یک اثر هنری است»</span>
+                </div>
+            </div>
+            <div class="col-lg-5 col-md-7 d-none d-md-block">
+                <div class="topbar-info d-flex justify-content-end justify-content-lg-center gap-4">
+                    <span>
+                        <i class="fas fa-phone-alt text-warning"></i> 
+                        <a href="tel:9372108005">۹۳۷۲۱۰۸۰۰۵</a>
+                    </span>
+                    <span>
+                        <i class="fas fa-envelope text-warning"></i> 
+                        <a href="mailto:AzarYazdan@gmail.com">AzarYazdan@gmail.com</a>
+                    </span>
+                </div>
+            </div>
+            <div class="col-lg-3 col-12">
+                <div class="topbar-social d-flex justify-content-lg-end justify-content-center gap-2">
+                    <a href="#" aria-label="اینستاگرام"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="تلگرام"><i class="fab fa-telegram-plane"></i></a>
+                    <a href="#" aria-label="واتساپ"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="نامه"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ============================================ -->
+<!-- HEADER / NAVBAR -->
+<!-- ============================================ -->
+<header class="main-header">
+    <div class="container">
+        <nav class="navbar py-2">
+            <div class="navbar-inner">
+                
+                <!-- ===== سمت چپ: همبرگر (موبایل) ===== -->
+                <div class="navbar-left">
+                    <button class="hamburger-btn" type="button" onclick="toggleSideMenu()">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+
+                <!-- ===== وسط: لوگو ===== -->
+                <div class="navbar-center">
+                    <a class="navbar-brand logo" href="index.html">
+                        <img src="../image/domingo_1778753206621.webp" alt="تب فرش" />
+                    </a>
+                </div>
+
+                <!-- ===== ناوبری دسکتاپ (وسط) ===== -->
+                <div class="desktop-nav">
+                    <ul class="menu">
+                        <li><a href="index.html" class="">خانه</a></li>
+
+
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="contact.html">تماس با ما</a></li>
+                        <li><a href="products.html">محصولات</a></li>
+                    </ul>
+                </div>
+
+                <!-- ===== سمت راست: آیکون‌ها ===== -->
+                <div class="navbar-right">
+                    <button class="header-btn" onclick="goToProducts()" title="جستجو">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="header-btn" onclick="openModal('authModal')" title="ورود / ثبت نام">
+                        <i class="fas fa-user"></i>
+                    </button>
+                    <button class="header-btn" onclick="openModal('cartModal')" title="سبد خرید">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="badge">0</span>
+                    </button>
+                </div>
+
+            </div>
+        </nav>
+    </div>
+</header>
+
+<!-- ============================================ -->
+<!-- OVERLAY -->
+<!-- ============================================ -->
+<div id="sideOverlay" onclick="closeSideMenu()"></div>
+
+<!-- ============================================ -->
+<!-- SIDEBAR -->
+<!-- ============================================ -->
+<aside id="sidePanel" aria-hidden="true">
+    <button class="panel-close-btn" onclick="closeSideMenu()">
+        <i class="fas fa-times"></i>
+    </button>
+    <ul class="menu">
+        <li><a href="index.html" class="">خانه</a></li>
+
+
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+    </ul>
+</aside>
+
+<!-- ============================================ -->
+<!-- OVERLAY -->
+<!-- ============================================ -->
+<div id="sideOverlay" onclick="closeSideMenu()"></div>
+
+<!-- ============================================ -->
+<!-- SIDEBAR -->
+<!-- ============================================ -->
+<aside id="sidePanel" aria-hidden="true">
+    <button class="panel-close-btn" onclick="closeSideMenu()">
+        <i class="fas fa-times"></i>
+    </button>
+    <ul class="menu">
+        <li><a href="index.html" class="">خانه</a></li>
+
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+    </ul>
+</aside>
+
+
+<div class="modal fade" id="chatModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white border-0">
+                <div class="d-flex align-items-center gap-2">
+                    <div class="bg-white rounded-circle p-2">
+                        <i class="fas fa-headset text-danger"></i>
+                    </div>
+                    <div>
+                        <h5 class="modal-title fw-bold">پشتیبانی آنلاین</h5>
+                        <small class="text-white-50">پاسخگویی سریع</small>
+                    </div>
+                </div>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-0">
+                <!-- Chat Messages -->
+                <div id="chatMessages" class="p-3" style="height: 350px; overflow-y: auto; background: #f8f9fa;">
+                    <div class="d-flex mb-3">
+                        <div class="bg-white p-3 rounded-3 shadow-sm" style="max-width: 75%; border-right: 3px solid var(--primary-red);">
+                            <div class="d-flex align-items-center gap-2 mb-1">
+                                <span class="badge bg-danger">پشتیبان</span>
+                                <small class="text-muted">۱۰:۳۰</small>
+                            </div>
+                            <p class="mb-0">سلام! چطور می‌توانم به شما کمک کنم؟</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-3 justify-content-end">
+                        <div class="bg-danger text-white p-3 rounded-3 shadow-sm" style="max-width: 75%; border-left: 3px solid #7a2020;">
+                            <div class="d-flex align-items-center gap-2 mb-1 justify-content-end">
+                                <small class="text-white-50">۱۰:۳۲</small>
+                                <span class="badge bg-light text-dark">شما</span>
+                            </div>
+                            <p class="mb-0">سلام، قیمت فرش ابریشمی چقدر است؟</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-3">
+                        <div class="bg-white p-3 rounded-3 shadow-sm" style="max-width: 75%; border-right: 3px solid var(--primary-red);">
+                            <div class="d-flex align-items-center gap-2 mb-1">
+                                <span class="badge bg-danger">پشتیبان</span>
+                                <small class="text-muted">۱۰:۳۳</small>
+                            </div>
+                            <p class="mb-0">فرش‌های ابریشمی ما از ۱۲ میلیون تومان شروع می‌شوند. <br />آیا می‌خواهید محصولات را ببینید؟</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Chat Input -->
+                <div class="p-3 border-top bg-white">
+                    <div class="d-flex gap-2">
+                        <input type="text" id="chatInput" class="form-control" placeholder="پیام خود را بنویسید..." 
+                               onkeypress="if(event.key === 'Enter') sendChatMessage()" />
+                        <button class="btn btn-danger px-4" onclick="sendChatMessage()">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <div class="d-flex gap-2 mt-2 flex-nowrap">
+                        <button class="btn btn-sm btn-outline-secondary" onclick="quickReply('قیمت')">قیمت</button>
+                        <button class="btn btn-sm btn-outline-secondary" onclick="quickReply('محصولات')">محصولات</button>
+                        <button class="btn btn-sm btn-outline-secondary" onclick="quickReply('ارسال')">ارسال</button>
+                        <button class="btn btn-sm btn-outline-secondary" onclick="quickReply('تخفیف')">تخفیف</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ________________________________________________________________ -->
+
+
+
+
+    <!-- ============================================ -->
+    <!-- DISCOUNT HERO -->
+    <!-- ============================================ -->
+    <section class="discount-hero mt-lg-5">
+        <div class="hero-bg"></div>
+        <div class="hero-shape hero-shape-1"></div>
+        <div class="hero-shape hero-shape-2"></div>
+        <div class="container mt-lg-5">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <div class="hero-badge">
+                        <i class="fas fa-gift"></i> تخفیف‌های ویژه
+                    </div>
+                    <h1>پیشنهادهای <span>شگفت‌انگیز</span></h1>
+                    <p>فرصت رو از دست نده! این محصولات با تخفیف‌های ویژه فقط برای مدت محدود</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- TIMER -->
+    <!-- ============================================ -->
+    <section class="timer-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-auto">
+                    <div class="timer-box">
+                        <span class="timer-icon"><i class="fas fa-clock"></i></span>
+                        <span class="timer-label">زمان باقی‌مانده:</span>
+                        <span class="timer-display" id="timerDisplay">--:--:--</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- DISCOUNT PRODUCTS -->
+    <!-- ============================================ -->
+    <section class="discount-section">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                
+                <!-- Product 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="discount-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-image">
+                            <img src="../image/cb02.jpg" alt="تابلو شنی" />
+                            <span class="discount-badge">-۳۵%</span>
+                            <span class="stock-badge"><i class="fas fa-circle"></i> موجود</span>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-category">تابلوفرش مدرن</span>
+                            <h3>تابلو شنی</h3>
+                            <p class="desc">با این تابلو شنی، هر لحظه منظره‌ای جدید خلق کنید!</p>
+                            <div class="price-row">
+                                <div class="price-info">
+                                    <span class="old-price">۱,۲۰۰,۰۰۰ تومان</span>
+                                    <span class="new-price">۷۸۰,۰۰۰ <span class="currency">تومان</span></span>
+                                </div>
+                                <button class="btn-add" onclick="addToCart(this)">
+                                    <i class="fas fa-shopping-bag"></i>
+                                    <span>افزودن</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="discount-card" data-aos="fade-up" data-aos-delay="250">
+                        <div class="card-image">
+                            <img src="../image/سیمرغ-2.jpg" alt="تابلو سیمرغ" />
+                            <span class="discount-badge">-۲۰%</span>
+                            <span class="stock-badge"><i class="fas fa-circle"></i> موجود</span>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-category">تابلوفرش کلاسیک</span>
+                            <h3>تابلو سیمرغ</h3>
+                            <p class="desc">نمادی از شکوه و جاودانگی اسطوره‌ای ایران</p>
+                            <div class="price-row">
+                                <div class="price-info">
+                                    <span class="old-price">۹۰۰,۰۰۰ تومان</span>
+                                    <span class="new-price">۷۲۰,۰۰۰ <span class="currency">تومان</span></span>
+                                </div>
+                                <button class="btn-add" onclick="addToCart(this)">
+                                    <i class="fas fa-shopping-bag"></i>
+                                    <span>افزودن</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="discount-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="card-image">
+                            <img src="../image/6-6.jpg" alt="تابلو طرح گل" />
+                            <span class="discount-badge">-۵۰%</span>
+                            <span class="stock-badge"><i class="fas fa-circle"></i> محدود</span>
+                        </div>
+                        <div class="card-body">
+                            <span class="card-category">تابلوفرش مدرن</span>
+                            <h3>تابلو طرح گل</h3>
+                            <p class="desc">طراوت و زیبایی طبیعت را به خانه‌تان بیاورید</p>
+                            <div class="price-row">
+                                <div class="price-info">
+                                    <span class="old-price">۱,۰۰۰,۰۰۰ تومان</span>
+                                    <span class="new-price">۵۰۰,۰۰۰ <span class="currency">تومان</span></span>
+                                </div>
+                                <button class="btn-add" onclick="addToCart(this)">
+                                    <i class="fas fa-shopping-bag"></i>
+                                    <span>افزودن</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+                  <div class="back-btn-container">
+
+    <button class="btn-back mt-4" onclick="history.back()">
+    <i class="fas fa-arrow-right"></i>
+    <span>بازگشت</span>
+</button>
+  </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SCRIPTS -->
+    <!-- ============================================ -->
+
+
+
+
+
+
+
+
+<!-- Footer -->
+
+<footer class="lux-footer row">
+  <div class="footer-bg">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="footer-inner d-flex row ">
+    <div class="footer-brand col-12 col-sm-5 col-lg-3 order-sm-1 order-lg-1 text-center text-lg-end">
+      <h2>فرش و تابلوفرش اصیل</h2>
+      <p>
+        زیبایی خانه با انتخابی اصیل معنا پیدا می‌کند.  
+        ما با ارائه فرش‌ها و تابلوفرش‌های خاص، خانه شما را گرم‌تر و چشم‌نوازتر می‌کنیم.
+      </p>
+
+       <div class="footer-social d-flex justify-content-center justify-content-lg-start">
+        <a href="#"><img src="../icon/bxl-facebok.svg" alt=""><i class="fab fa-instagram"></i></a>
+        <a href="#"><img src="../icon/bxl-instgram (1).svg" alt=""><i class="fab fa-telegram-plane"></i></a>
+        <a href="#"><img src="../icon/bxl-telgram.svg" alt=""><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><img src="../icon/bxl-whtsapp.svg" alt=""><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-links col-12 col-sm-5 col-lg-2 order-sm-3 order-lg-2 text-center text-lg-end">
+      <h3>دسترسی سریع</h3>
+      <ul>
+        <li>
+          <a href="index.html">خانه <span class="arrow">→</span></a>
+        </li>
+        <li>
+          <a href="products.html">محصولات <span class="arrow">→</span></a>
+        </li>
+        <li>
+          <a href="blog.html">وبلاگ <span class="arrow">→</span></a>
+        </li>
+        <li>
+          <a href="about.html">درباره ما <span class="arrow">→</span></a>
+        </li>
+        <li>
+          <a href="contact.html">تماس با ما <span class="arrow">→</span></a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="footer-links col-12 col-sm-5 col-lg-2 order-sm-4 order-lg-3 text-center text-lg-end ">
+      <h3>خدمات ما</h3>
+      <ul>
+        <li><a href="#">مشاوره خرید <span class="arrow">→</span></a></li>
+        <li><a href="#">انتخاب فرش مناسب <span class="arrow">→</span></a></li>
+        <li><a href="#">تابلوفرش سفارشی <span class="arrow">→</span></a></li>
+        <li><a href="#">ارسال سریع <span class="arrow">→</span></a></li>
+        <li><a href="#">پشتیبانی مشتریان <span class="arrow">→</span></a></li>
+      </ul>
+    </div>
+
+    <div class="footer-news col-12 col-sm-5 col-lg-3 order-sm-2 order-lg-4 text-center text-lg-end">
+      <h3>خبرنامه</h3>
+      <p>برای دریافت جدیدترین محصولات و پیشنهادهای ویژه، ایمیل خود را ثبت کنید.</p>
+      <form class="newsletter-form d-flex justify-content-center justify-content-lg-start">
+        <input type="email" placeholder="ایمیل شما">
+        <button type="submit">عضویت</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 - تمامی حقوق برای فرش و تابلوفرش اصیل محفوظ است.</p>
+  </div>
+</footer>
+    <!-- ============================================ -->
+    <!-- FIXED BUTTONS -->
+    <!-- ============================================ -->
+<!-- ============================================ -->
+<!-- FIXED BUTTONS -->
+<!-- ============================================ -->
+
+<!-- دکمه رفتن به بالا -->
+<button class="fixed-btn-custom top-btn" onclick="scrollToTop()">
+    <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- دکمه چت آنلاین شناور -->
+<button class="fixed-btn-custom chat-btn" onclick="openModal('chatModal')" title="چت آنلاین">
+    <i class="fas fa-headset"></i>
+</button>
+
+<!-- دکمه چت آنلاین با استایل ویجت (اختیاری) -->
+<button class="contact-widget" style="border: none; cursor: pointer;">
+    <span class="widget-icon">
+        <i class="fas fa-headset"></i>
+    </span>
+    <span class="widget-text"><a href="contact.html">ارتباط با ما</a></span>
+</button>
+    
+    <!-- ============================================ -->
+    <!-- MODALS -->
+    <!-- ============================================ -->
+    <!-- Auth Modal -->
+
+<!-- AUTH MODAL - نسخه فشرده و بدون اسکرول -->
+<!-- ============================================ -->
+<div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-md">
+        <div class="modal-content auth-modal-compact">
+            
+            <!-- دکمه بستن -->
+            <button type="button" class="auth-close-compact" data-bs-dismiss="modal">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <!-- محتوای اصلی -->
+            <div class="auth-modal-compact-body">
+                
+                <!-- لوگو و عنوان -->
+                <div class="auth-header-compact">
+                    <img src="../image/domingo_1778753206621.webp" alt="تب فرش" class="auth-logo-compact" />
+                    <h2>خوش آمدید</h2>
+                    <p>وارد حساب خود شوید یا ثبت نام کنید</p>
+                </div>
+
+                <!-- تب‌ها -->
+                <div class="auth-tabs-compact">
+                    <button class="auth-tab-compact active" data-tab="login" onclick="switchAuthTabCompact('login')">
+                        <span class="tab-icon"><i class="fas fa-sign-in-alt"></i></span>
+                        ورود
+                    </button>
+                    <button class="auth-tab-compact" data-tab="register" onclick="switchAuthTabCompact('register')">
+                        <span class="tab-icon"><i class="fas fa-user-plus"></i></span>
+                        ثبت نام
+                    </button>
+                    <span class="auth-tab-slider-compact"></span>
+                </div>
+
+                <!-- ===== فرم ورود ===== -->
+                <div class="auth-form-compact active" id="loginFormCompact">
+                    <form onsubmit="handleLoginCompact(event); return false;">
+                        <div class="auth-field-compact">
+                            <div class="auth-field-input-compact ">
+                                <i class="fas fa-envelope "></i>
+                                <input type="text" placeholder="ایمیل یا شماره موبایل" required />
+                            </div>
+                        </div>
+
+                        <div class="auth-field-compact">
+                            <div class="auth-field-input-compact">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" placeholder="رمز عبور" required id="loginPassCompact" />
+                                <button type="button" class="auth-eye-compact" onclick="togglePassCompact('loginPassCompact', this)">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="auth-options-compact">
+                            <label class="auth-check-compact">
+                                <input type="checkbox" checked />
+                                <span class="checkmark-compact"></span>
+                                مرا به خاطر بسپار
+                            </label>
+                            <a href="#" class="auth-forgot-compact">فراموشی رمز</a>
+                        </div>
+
+                        <button type="submit" class="auth-btn-compact login-btn-compact">
+                            <span>ورود</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </form>
+
+                    <div class="auth-divider-compact">
+                        <span>یا</span>
+                    </div>
+
+                    <div class="auth-social-compact">
+                        <button type="button" class="social-btn-compact google">
+                            <i class="fab fa-google"></i> گوگل
+                        </button>
+                        <button type="button" class="social-btn-compact telegram">
+                            <i class="fab fa-telegram"></i> تلگرام
+                        </button>
+                    </div>
+                </div>
+
+                <!-- ===== فرم ثبت نام - فشرده ===== -->
+                <div class="auth-form-compact" id="registerFormCompact">
+                    <form onsubmit="handleRegisterCompact(event); return false;">
+                        <!-- ردیف اول: نام و نام خانوادگی -->
+                        <div class="auth-row-compact">
+                            <div class="auth-field-compact half">
+                                <div class="auth-field-input-compact">
+                                    <i class="fas fa-user"></i>
+                                    <input type="text" placeholder="نام" required />
+                                </div>
+                            </div>
+                            <div class="auth-field-compact half">
+                                <div class="auth-field-input-compact">
+                                    <i class="fas fa-user"></i>
+                                    <input type="text" placeholder="نام خانوادگی" required />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ردیف دوم: ایمیل و موبایل -->
+                        <div class="auth-row-compact">
+                            <div class="auth-field-compact half">
+                                <div class="auth-field-input-compact">
+                                    <i class="fas fa-envelope"></i>
+                                    <input type="email" placeholder="ایمیل" required />
+                                </div>
+                            </div>
+                            <div class="auth-field-compact half">
+                                <div class="auth-field-input-compact">
+                                    <i class="fas fa-phone"></i>
+                                    <input type="tel" placeholder="موبایل" required />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ردیف سوم: رمز و تکرار رمز -->
+                        <div class="auth-row-compact">
+                            <div class="auth-field-compact half">
+                                <div class="auth-field-input-compact">
+                                    <i class="fas fa-lock"></i>
+                                    <input type="password" placeholder="رمز عبور" required id="registerPassCompact" />
+                                    <button type="button" class="auth-eye-compact" onclick="togglePassCompact('registerPassCompact', this)">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="auth-field-compact half">
+                                <div class="auth-field-input-compact">
+                                    <i class="fas fa-check-circle"></i>
+                                    <input type="password" placeholder="تکرار رمز" required id="registerPassConfirmCompact" />
+                                    <button type="button" class="auth-eye-compact" onclick="togglePassCompact('registerPassConfirmCompact', this)">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- کپچا -->
+                        <div class="auth-captcha-compact">
+                            <div class="captcha-box-compact">
+                                <span class="captcha-code-compact" id="captchaCodeCompact">A7KX2B</span>
+                                <button type="button" class="captcha-refresh-compact" onclick="refreshCaptchaCompact()">
+                                    <i class="fas fa-sync-alt"></i>
+                                </button>
+                            </div>
+                            <div class="captcha-input-compact">
+                                <i class="fas fa-shield-alt"></i>
+                                <input type="text" placeholder="کد امنیتی" required id="captchaInputCompact" />
+                            </div>
+                        </div>
+
+                        <div class="auth-options-compact">
+                            <label class="auth-check-compact">
+                                <input type="checkbox" required />
+                                <span class="checkmark-compact"></span>
+                                <span class="terms-text-compact">شرایط را <a href="#">می‌پذیرم</a></span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="auth-btn-compact register-btn-compact">
+                            <span>ثبت نام</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- Cart Modal -->
+
+<!-- SHOPPING CART MODAL - نسخه بهینه -->
+<!-- ============================================ -->
+<div class="modal fade" id="cartModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-md">
+        <div class="modal-content cart-modal-content">
+            <!-- هدر مودال -->
+            <div class="modal-header cart-modal-header">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="cart-header-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count-badge" id="cartTotalItems">۳</span>
+                    </div>
+                    <div>
+                        <h5 class="modal-title fw-bold">سبد خرید</h5>
+                        <small class="text-muted">محصولات انتخاب شده</small>
+                    </div>
+                </div>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+
+            <!-- لیست محصولات (با ارتفاع محدود) -->
+            <div class="modal-body cart-modal-body">
+                <div class="cart-items-wrapper">
+                    <!-- محصول ۱ -->
+                    <div class="cart-item" data-product-id="1">
+                        <div class="cart-item-image">
+                            <img src="../image/Persian-rug-ideas-5-1.webp" alt="فرش دستباف" />
+                            <span class="cart-item-badge">تخفیف</span>
+                        </div>
+                        <div class="cart-item-details">
+                            <h6 class="cart-item-title">فرش دستباف سنتی</h6>
+                            <div class="cart-item-meta">
+                                <span class="cart-item-category">فرش دستباف</span>
+                                <span class="cart-item-code">FR-۱۰۲۴</span>
+                            </div>
+                            <div class="cart-item-price">
+                                <span class="current-price">۸,۵۰۰,۰۰۰</span>
+                                <span class="old-price">۹,۲۰۰,۰۰۰</span>
+                                <span class="discount-badge">-۷٪</span>
+                            </div>
+                        </div>
+                        <div class="cart-item-actions">
+                            <div class="quantity-control">
+                                <button class="qty-btn qty-minus" onclick="updateQuantity(this, -1)">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                                <input type="number" class="qty-input" value="۱" min="1" max="10" readonly />
+                                <button class="qty-btn qty-plus" onclick="updateQuantity(this, 1)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                            <button class="cart-remove-btn" onclick="removeItem(this)" title="حذف محصول">
+                                <i class="fas fa-trash-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- محصول ۲ -->
+                    <div class="cart-item" data-product-id="2">
+                        <div class="cart-item-image">
+                            <img src="../image/silk-design-carpet-model-4.jpg" alt="فرش ابریشمی" />
+                            <span class="cart-item-badge">ویژه</span>
+                        </div>
+                        <div class="cart-item-details">
+                            <h6 class="cart-item-title">فرش ابریشم لوکس</h6>
+                            <div class="cart-item-meta">
+                                <span class="cart-item-category">فرش ابریشمی</span>
+                                <span class="cart-item-code">FR-۲۰۳۴</span>
+                            </div>
+                            <div class="cart-item-price">
+                                <span class="current-price">۱۲,۲۰۰,۰۰۰</span>
+                                <span class="old-price">۱۴,۰۰۰,۰۰۰</span>
+                                <span class="discount-badge">-۱۳٪</span>
+                            </div>
+                        </div>
+                        <div class="cart-item-actions">
+                            <div class="quantity-control">
+                                <button class="qty-btn qty-minus" onclick="updateQuantity(this, -1)">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                                <input type="number" class="qty-input" value="۲" min="1" max="10" readonly />
+                                <button class="qty-btn qty-plus" onclick="updateQuantity(this, 1)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                            <button class="cart-remove-btn" onclick="removeItem(this)" title="حذف محصول">
+                                <i class="fas fa-trash-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- محصول ۳ -->
+                    <div class="cart-item" data-product-id="3">
+                        <div class="cart-item-image">
+                            <img src="../image/royal-red-carpet-model-6.jpg" alt="فرش سلطنتی" />
+                            <span class="cart-item-badge">پر فروش</span>
+                        </div>
+                        <div class="cart-item-details">
+                            <h6 class="cart-item-title">فرش نفیس سلطنتی</h6>
+                            <div class="cart-item-meta">
+                                <span class="cart-item-category">فرش سلطنتی</span>
+                                <span class="cart-item-code">FR-۳۰۵۶</span>
+                            </div>
+                            <div class="cart-item-price">
+                                <span class="current-price">۱۷,۱۰۰,۰۰۰</span>
+                                <span class="old-price">۱۹,۵۰۰,۰۰۰</span>
+                                <span class="discount-badge">-۱۲٪</span>
+                            </div>
+                        </div>
+                        <div class="cart-item-actions">
+                            <div class="quantity-control">
+                                <button class="qty-btn qty-minus" onclick="updateQuantity(this, -1)">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                                <input type="number" class="qty-input" value="۱" min="1" max="10" readonly />
+                                <button class="qty-btn qty-plus" onclick="updateQuantity(this, 1)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                            <button class="cart-remove-btn" onclick="removeItem(this)" title="حذف محصول">
+                                <i class="fas fa-trash-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- خلاصه سبد خرید (ثابت در پایین) -->
+            <div class="modal-footer cart-modal-footer">
+                <div class="cart-summary">
+                    <div class="cart-summary-row">
+                        <span>جمع کل</span>
+                        <span id="cartSubtotal">۳۷,۸۰۰,۰۰۰</span>
+                    </div>
+                    <div class="cart-summary-row discount">
+                        <span>تخفیف</span>
+                        <span id="cartDiscount">-۴,۰۰۰,۰۰۰</span>
+                    </div>
+                    <div class="cart-summary-row delivery">
+                        <span>هزینه ارسال</span>
+                        <span id="cartDelivery">رایگان</span>
+                    </div>
+                    <div class="cart-summary-divider"></div>
+                    <div class="cart-summary-row total">
+                        <span>قابل پرداخت</span>
+                        <span id="cartTotal">۳۳,۸۰۰,۰۰۰</span>
+                    </div>
+                </div>
+
+                <div class="cart-actions w-100">
+                    <button class="btn cart-continue" data-bs-dismiss="modal">
+                        <i class="fas fa-arrow-right me-2"></i> ادامه خرید
+                    </button>
+                    <button class="btn cart-checkout" onclick="checkout()">
+                        <i class="fas fa-lock me-2"></i> پرداخت نهایی
+                        <span class="checkout-ripple"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- ============================================ -->
+    <!-- SCRIPTS -->
+    <!-- ============================================ -->
+    <script src="../bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../static js/landing.js"></script>
+    <script src="../static js/script.js"></script>
+
+
+</body>
+</html>

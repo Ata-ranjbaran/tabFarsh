@@ -1,0 +1,895 @@
+/* ============================================ */
+/* BLOG STYLE - هماهنگ با پالت رنگی سایت */
+/* ============================================ */
+
+:root {
+    --primary-red: #9C2A2A;
+    --primary-red-dark: #7a2020;
+    --primary-red-light: #b83a3a;
+    --primary-dark: #111827;
+    --primary-dark-light: #1a2332;
+    --primary-light: #f5f7fb;
+    --gold: #f59e0b;
+    --gold-light: #fbbf24;
+    --white: #ffffff;
+    --gray-50: #f8f9fc;
+    --gray-100: #f0f2f8;
+    --gray-200: #e2e6ee;
+    --gray-300: #c5cbd8;
+    --gray-400: #9aa2b5;
+    --gray-500: #6b748b;
+    --gray-600: #4a5268;
+    --gray-700: #323a4e;
+    --shadow-sm: 0 2px 8px rgba(17, 24, 39, 0.06);
+    --shadow-md: 0 4px 16px rgba(17, 24, 39, 0.08);
+    --shadow-lg: 0 8px 32px rgba(17, 24, 39, 0.12);
+    --shadow-xl: 0 12px 48px rgba(17, 24, 39, 0.15);
+    --shadow-red: 0 8px 32px rgba(156, 42, 42, 0.25);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', 'Tahoma', sans-serif;
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    line-height: 1.9;
+    overflow-x: hidden;
+}
+
+/* ============================================ */
+/* HERO - خلاقانه با افکت‌های خاص */
+/* ============================================ */
+.hero {
+    position: relative;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 0 60px;
+    overflow: hidden;
+    background: linear-gradient(160deg, var(--primary-dark) 0%, #0d1420 50%, var(--primary-dark-light) 100%);
+    isolation: isolate;
+}
+
+/* افکت پس‌زمینه متحرک */
+.hero-bg-pattern {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: 0.06;
+    background-image: 
+        radial-gradient(circle at 20% 30%, var(--gold-light) 1px, transparent 1px),
+        radial-gradient(circle at 80% 70%, var(--gold-light) 1px, transparent 1px);
+    background-size: 50px 50px;
+    animation: patternMove 20s linear infinite;
+}
+
+@keyframes patternMove {
+    0% { transform: translate(0, 0) rotate(0deg); }
+    100% { transform: translate(20px, 20px) rotate(2deg); }
+}
+
+.hero .shape {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    z-index: 0;
+    animation: heroFloat 8s ease-in-out infinite alternate;
+}
+
+.hero .shape-1 {
+    width: 350px;
+    height: 350px;
+    background: rgba(156, 42, 42, 0.12);
+    top: -80px;
+    right: -50px;
+}
+
+.hero .shape-2 {
+    width: 300px;
+    height: 300px;
+    background: rgba(251, 191, 36, 0.06);
+    bottom: -80px;
+    left: -50px;
+    animation-delay: 3s;
+}
+
+.hero .shape-3 {
+    width: 200px;
+    height: 200px;
+    background: rgba(156, 42, 42, 0.06);
+    top: 40%;
+    left: 30%;
+    animation-delay: 5s;
+}
+
+@keyframes heroFloat {
+    0% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(30px, -30px) scale(1.1); }
+    100% { transform: translate(-20px, 20px) scale(0.9); }
+}
+
+.hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* کارت هرو با شیشه‌ای */
+.hero-card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 28px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    animation: fadeUp 1s ease both;
+    transition: all 0.4s ease;
+}
+
+.hero-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(251, 191, 36, 0.15);
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-card .tag {
+    display: inline-block;
+    padding: 6px 18px;
+    border-radius: 50px;
+    background: rgba(156, 42, 42, 0.2);
+    color: var(--gold-light);
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.hero-card .tag i {
+    color: var(--gold-light);
+}
+
+.hero-card h1 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 900;
+    line-height: 1.2;
+    color: var(--white);
+    margin-bottom: 16px;
+}
+
+.hero-card h1 span {
+    background: linear-gradient(135deg, var(--gold-light), var(--gold));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-card p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.05rem;
+    line-height: 2;
+    max-width: 700px;
+}
+
+.hero-card .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.85rem;
+}
+
+.hero-card .meta span {
+    background: rgba(255, 255, 255, 0.04);
+    padding: 6px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(10px);
+}
+
+.hero-card .meta i {
+    color: var(--gold-light);
+}
+
+/* تصویر هرو */
+.hero-image {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    border: 3px solid rgba(156, 42, 42, 0.15);
+    transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+}
+
+.hero-image::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 40%, rgba(17, 24, 39, 0.4) 100%);
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+}
+
+.hero-image:hover::before {
+    opacity: 1;
+}
+
+.hero-image:hover {
+    transform: scale(1.02) rotate(-1deg);
+    border-color: var(--gold-light);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    min-height: 380px;
+    transition: transform 0.6s ease;
+}
+
+.hero-image:hover img {
+    transform: scale(1.05);
+}
+
+/* ============================================ */
+/* CONTENT WRAP */
+/* ============================================ */
+.content-wrap {
+    margin-top: -30px;
+    position: relative;
+    z-index: 2;
+    padding-bottom: 60px;
+}
+
+.main-card {
+    background: var(--white);
+    border-radius: 24px;
+    box-shadow: var(--shadow-lg);
+    padding: 36px 32px;
+    border: 1px solid rgba(156, 42, 42, 0.04);
+    transition: all 0.4s ease;
+}
+
+.main-card:hover {
+    box-shadow: var(--shadow-xl);
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary-dark);
+    margin-bottom: 18px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: -6px;
+    width: 60%;
+    height: 3px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, var(--primary-red), var(--gold));
+}
+
+.main-card p {
+    line-height: 2.2;
+    color: var(--gray-600);
+    font-size: 1.02rem;
+}
+
+/* ===== اطلاعات باکس ===== */
+.info-box {
+    background: var(--primary-light);
+    border-radius: 18px;
+    padding: 22px 26px;
+    margin: 20px 0;
+    border-right: 4px solid var(--primary-red);
+    transition: all 0.35s ease;
+}
+
+.info-box:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.info-box i {
+    color: var(--primary-red);
+    font-size: 1.4rem;
+    margin-left: 8px;
+}
+
+.info-box h4 {
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+.info-box p {
+    margin-bottom: 0;
+}
+
+/* ===== تیپ لیست ===== */
+.tip-list {
+    list-style: none;
+    padding: 0;
+}
+
+.tip-list li {
+    padding: 10px 16px;
+    margin-bottom: 8px;
+    border-radius: 12px;
+    background: var(--primary-light);
+    border-right: 3px solid var(--primary-red);
+    line-height: 1.9;
+    transition: all 0.3s ease;
+}
+
+.tip-list li:hover {
+    transform: translateX(-4px);
+    background: rgba(156, 42, 42, 0.04);
+}
+
+.tip-list li::before {
+    content: "✦";
+    color: var(--primary-red);
+    margin-left: 8px;
+}
+
+/* ============================================ */
+/* SIDEBAR */
+/* ============================================ */
+.sidebar-card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid rgba(156, 42, 42, 0.04);
+    transition: all 0.3s ease;
+}
+
+.sidebar-card:hover {
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-red);
+}
+
+.sidebar-card h5 {
+    font-weight: 800;
+    color: var(--primary-dark);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sidebar-card h5 i {
+    color: var(--primary-red);
+}
+
+/* ===== دسته‌بندی ===== */
+.category-list a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--gray-600);
+    background: var(--primary-light);
+    margin-bottom: 8px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.category-list a:hover {
+    background: var(--primary-red);
+    color: var(--white);
+    transform: translateX(-4px);
+    box-shadow: var(--shadow-red);
+}
+
+.category-list a i {
+    color: var(--primary-red);
+    transition: color 0.3s ease;
+}
+
+.category-list a:hover i {
+    color: var(--white);
+}
+
+/* ===== بج نرم ===== */
+.badge-soft {
+    background: rgba(156, 42, 42, 0.06);
+    color: var(--primary-red);
+    padding: 4px 14px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.75rem;
+    display: inline-block;
+}
+
+/* ===== نویسنده ===== */
+.author-box {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    padding: 20px 24px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, var(--primary-light), var(--white));
+    border: 1px solid rgba(156, 42, 42, 0.04);
+}
+
+.author-box img {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-red);
+}
+
+.author-box h5 {
+    font-weight: 800;
+    color: var(--primary-dark);
+}
+
+.author-box p {
+    color: var(--gray-500);
+    font-size: 0.9rem;
+    margin-bottom: 0;
+}
+
+/* ============================================ */
+/* COMMENTS */
+/* ============================================ */
+.comment-card {
+    background: var(--primary-light);
+    border-radius: 16px;
+    padding: 18px 22px;
+    margin-top: 14px;
+    border: 1px solid rgba(156, 42, 42, 0.04);
+    transition: all 0.3s ease;
+}
+
+.comment-card:hover {
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.comment-card strong {
+    color: var(--primary-dark);
+}
+
+.comment-card small {
+    color: var(--gray-400);
+}
+
+.comment-card p {
+    color: var(--gray-600);
+    margin-top: 6px;
+    margin-bottom: 0;
+}
+
+/* ============================================ */
+/* NEWSLETTER SIDEBAR */
+/* ============================================ */
+.sidebar-card .form-control {
+    border: 2px solid var(--gray-200);
+    border-radius: 14px;
+    padding: 10px 14px;
+    font-family: 'Vazirmatn', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.sidebar-card .form-control:focus {
+    border-color: var(--primary-red);
+    box-shadow: 0 0 0 4px rgba(156, 42, 42, 0.06);
+}
+
+.sidebar-card .btn-newsletter {
+    width: 100%;
+    padding: 10px;
+    border-radius: 14px;
+    border: none;
+    background: linear-gradient(135deg, var(--primary-red), var(--primary-red-dark));
+    color: var(--white);
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+.sidebar-card .btn-newsletter:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-red);
+}
+
+/* ============================================ */
+/* RESPONSIVE */
+/* ============================================ */
+@media (max-width: 992px) {
+    .hero {
+        min-height: auto;
+        padding: 110px 0 40px;
+    }
+    .hero-image img {
+        min-height: 260px;
+    }
+    .hero-card h1 {
+        font-size: 2rem;
+    }
+    .main-card {
+        padding: 24px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 100px 0 30px;
+    }
+    .hero-card h1 {
+        font-size: 1.6rem;
+    }
+    .hero-card p {
+        font-size: 0.95rem;
+    }
+    .hero-card .meta {
+        font-size: 0.75rem;
+    }
+    .hero-image img {
+        min-height: 200px;
+    }
+    .main-card {
+        padding: 18px 16px;
+    }
+    .section-title {
+        font-size: 1.2rem;
+    }
+    .author-box {
+        flex-direction: column;
+        text-align: center;
+    }
+    .content-wrap {
+        margin-top: -20px;
+    }
+    .sidebar-card {
+        padding: 18px;
+    }
+    .hero .shape-1,
+    .hero .shape-2,
+    .hero .shape-3 {
+        width: 150px;
+        height: 150px;
+        filter: blur(60px);
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-card h1 {
+        font-size: 1.3rem;
+    }
+    .hero-card .tag {
+        font-size: 0.7rem;
+        padding: 4px 14px;
+    }
+    .hero-image img {
+        min-height: 160px;
+    }
+    .main-card p {
+        font-size: 0.9rem;
+    }
+    .info-box {
+        padding: 16px 18px;
+    }
+    .tip-list li {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+    .comment-card {
+        padding: 14px 16px;
+    }
+    .author-box {
+        padding: 16px;
+    }
+}
+
+
+/* ============================================ */
+/* SIDEBAR - استیکی با اسکرول */
+/* ============================================ */
+
+/* کلاس اصلی برای سایدبار */
+.sidebar-sticky {
+    position: sticky;
+    top: 100px; /* فاصله از بالای صفحه - با توجه به ارتفاع هدر تنظیم کنید */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ===== اطمینان از هماهنگی ارتفاع ===== */
+.content-wrap .row {
+    align-items: flex-start;
+}
+
+/* ============================================ */
+/* SIDEBAR CARDS */
+/* ============================================ */
+.sidebar-card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid rgba(156, 42, 42, 0.04);
+    transition: all 0.3s ease;
+}
+
+.sidebar-card:hover {
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-red);
+}
+
+.sidebar-card h5 {
+    font-weight: 800;
+    color: var(--primary-dark);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sidebar-card h5 i {
+    color: var(--primary-red);
+}
+
+/* ===== دسته‌بندی ===== */
+.category-list a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--gray-600);
+    background: var(--primary-light);
+    margin-bottom: 8px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.category-list a:hover {
+    background: var(--primary-red);
+    color: var(--white);
+    transform: translateX(-4px);
+    box-shadow: var(--shadow-red);
+}
+
+.category-list a i {
+    color: var(--primary-red);
+    transition: color 0.3s ease;
+}
+
+.category-list a:hover i {
+    color: var(--white);
+}
+
+/* ===== بج نرم ===== */
+.badge-soft {
+    background: rgba(156, 42, 42, 0.06);
+    color: var(--primary-red);
+    padding: 4px 14px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.75rem;
+    display: inline-block;
+}
+
+/* ===== خبرنامه ===== */
+.sidebar-card .form-control {
+    border: 2px solid var(--gray-200);
+    border-radius: 14px;
+    padding: 10px 14px;
+    font-family: 'Vazirmatn', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.sidebar-card .form-control:focus {
+    border-color: var(--primary-red);
+    box-shadow: 0 0 0 4px rgba(156, 42, 42, 0.06);
+}
+
+.sidebar-card .btn-newsletter {
+    width: 100%;
+    padding: 10px;
+    border-radius: 14px;
+    border: none;
+    background: linear-gradient(135deg, var(--primary-red), var(--primary-red-dark));
+    color: var(--white);
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+.sidebar-card .btn-newsletter:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-red);
+}
+
+/* ============================================ */
+/* RESPONSIVE - غیرفعال کردن استیکی در موبایل */
+/* ============================================ */
+@media (max-width: 992px) {
+    .sidebar-sticky {
+        position: static !important;
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .sidebar-card {
+        padding: 18px;
+    }
+}
+
+
+
+
+
+
+
+
+
+        /* ===== دکمه برگشت ===== */
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 18px;
+            border-radius: 50px;
+            border: 2px solid var(--gray-200);
+            background: var(--white);
+            color: var(--gray-500);
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+
+        .btn-back:hover {
+            border-color: var(--primary-red);
+            color: var(--primary-red);
+            transform: translateX(-4px);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-back i {
+            transition: transform 0.3s ease;
+        }
+
+        .btn-back:hover i {
+            transform: translateX(-4px);
+        }
+
+        .back-btn-container {
+            display: flex;
+            justify-content: flex-start;
+            margin-top: 20px;
+        }
+
+               .sidebar-sticky {
+            position: sticky !important;
+            top: 120px !important;
+            align-self: flex-start !important;
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 20px !important;
+        }
+
+        /* اطمینان از هم‌ترازی صحیح ستون‌ها */
+        .content-wrap .row {
+            display: flex !important;
+            align-items: flex-start !important;
+            flex-wrap: wrap !important;
+        }
+
+
+
+
+
+
+
+
+
+                /* کلاس اصلی برای سایدبار استیکی - اینجا تعریف شده */
+        .sidebar-sticky {
+            position: sticky !important;
+            top: 120px !important;
+            align-self: flex-start !important;
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 20px !important;
+        }
+
+        /* اطمینان از هم‌ترازی صحیح ستون‌ها */
+        .content-wrap .row {
+            display: flex !important;
+            align-items: flex-start !important;
+            flex-wrap: wrap !important;
+        }
+
+        /* ===== دکمه برگشت ===== */
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 18px;
+            border-radius: 50px;
+            border: 2px solid var(--gray-200);
+            background: var(--white);
+            color: var(--gray-500);
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+
+        .btn-back:hover {
+            border-color: var(--primary-red);
+            color: var(--primary-red);
+            transform: translateX(-4px);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-back i {
+            transition: transform 0.3s ease;
+        }
+
+        .btn-back:hover i {
+            transform: translateX(-4px);
+        }
+
+        .back-btn-container {
+            display: flex;
+            justify-content: flex-start;
+            margin-top: 20px;
+        }
+
+        /* ============================================ */
+        /* RESPONSIVE - غیرفعال کردن استیکی در موبایل */
+        /* ============================================ */
+        @media (max-width: 992px) {
+            .sidebar-sticky {
+                position: static !important;
+                margin-top: 30px;
+            }
+            
+            .content-wrap .row {
+                flex-direction: column !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .sidebar-card {
+                padding: 18px;
+            }
+            
+            .back-btn-container {
+                justify-content: center;
+            }
+        }

@@ -1,0 +1,2015 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>گالری فرش و تابلو | صفحه اصلی</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="../bootstrap-5.3.3-dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../static css/style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../static css/landing.css">
+    <link rel="stylesheet" href="../static css/contact.css">
+  <style>
+    /* ============================================ */
+/* DASHBOARD - استایل کامل */
+/* ============================================ */
+
+:root {
+    --primary-red: #9C2A2A;
+    --primary-red-dark: #7a2020;
+    --primary-dark: #111827;
+    --primary-dark-light: #1a2332;
+    --primary-light: #f5f7fb;
+    --gold: #f59e0b;
+    --gold-light: #fbbf24;
+    --white: #ffffff;
+    --shadow-sm: 0 2px 8px rgba(17, 24, 39, 0.06);
+    --shadow-md: 0 4px 16px rgba(17, 24, 39, 0.08);
+    --shadow-lg: 0 8px 32px rgba(17, 24, 39, 0.12);
+    --shadow-xl: 0 12px 48px rgba(17, 24, 39, 0.15);
+    --shadow-red: 0 8px 32px rgba(156, 42, 42, 0.25);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', 'Tahoma', sans-serif;
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+/* ============================================ */
+/* DASHBOARD MAIN */
+/* ============================================ */
+.dashboard-main {
+    padding: 30px 0 60px;
+    background: var(--primary-light);
+    min-height: 80vh;
+}
+
+/* ============================================ */
+/* SIDEBAR */
+/* ============================================ */
+.dashboard-sidebar {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 28px 20px;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(156, 42, 42, 0.04);
+    position: sticky;
+    top: 20px;
+}
+
+/* ===== User Card ===== */
+.user-card {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(17, 24, 39, 0.04);
+    margin-bottom: 20px;
+}
+
+.user-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-red), var(--gold));
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 900;
+    margin: 0 auto 12px;
+    box-shadow: var(--shadow-red);
+}
+
+.user-card h4 {
+    font-weight: 800;
+    color: var(--primary-dark);
+    margin-bottom: 2px;
+}
+
+.user-card p {
+    color: var(--gray-400);
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+
+.user-badge {
+    display: inline-block;
+    padding: 4px 16px;
+    border-radius: 50px;
+    background: rgba(74, 222, 128, 0.12);
+    color: #16a34a;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.user-badge i {
+    font-size: 0.6rem;
+    margin-left: 4px;
+}
+
+/* ===== Menu ===== */
+.dashboard-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.dashboard-menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    color: var(--gray-600);
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    position: relative;
+}
+
+.dashboard-menu a i {
+    width: 20px;
+    font-size: 1rem;
+    color: var(--gray-400);
+    transition: color 0.3s ease;
+}
+
+.dashboard-menu a:hover {
+    background: rgba(156, 42, 42, 0.04);
+    color: var(--primary-dark);
+}
+
+.dashboard-menu a:hover i {
+    color: var(--primary-red);
+}
+
+.dashboard-menu a.active {
+    background: rgba(156, 42, 42, 0.06);
+    color: var(--primary-red);
+}
+
+.dashboard-menu a.active i {
+    color: var(--primary-red);
+}
+
+.dashboard-menu a .badge-count {
+    margin-right: auto;
+    background: var(--primary-red);
+    color: var(--white);
+    font-size: 0.65rem;
+    padding: 0 10px;
+    border-radius: 50px;
+    font-weight: 700;
+}
+
+/* ===== Logout ===== */
+.logout-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(220, 38, 38, 0.06);
+    color: #dc2626;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+.logout-btn:hover {
+    background: #dc2626;
+    color: var(--white);
+}
+
+/* ============================================ */
+/* MAIN CONTENT */
+/* ============================================ */
+
+/* ===== Welcome Hero ===== */
+.welcome-hero {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary-dark-light));
+    border-radius: 20px;
+    padding: 30px 32px;
+    color: var(--white);
+    margin-bottom: 24px;
+    position: relative;
+    overflow: hidden;
+}
+
+.welcome-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 80% 20%, rgba(251, 191, 36, 0.05), transparent 50%);
+}
+
+.welcome-hero h1 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    position: relative;
+    z-index: 1;
+}
+
+.welcome-hero h1 span {
+    background: linear-gradient(135deg, var(--gold-light), var(--gold));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.welcome-hero p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.95rem;
+    margin-bottom: 0;
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== Stats ===== */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.stat-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 20px 18px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(156, 42, 42, 0.04);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-red);
+}
+
+.stat-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(156, 42, 42, 0.06);
+    color: var(--primary-red);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.stat-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-number {
+    font-size: 1.4rem;
+    font-weight: 900;
+    color: var(--primary-dark);
+    line-height: 1.2;
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: var(--gray-400);
+}
+
+/* ===== Profile Card ===== */
+.profile-card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 28px 32px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid rgba(156, 42, 42, 0.04);
+}
+
+.profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.profile-header h3 {
+    font-weight: 800;
+    color: var(--primary-dark);
+    font-size: 1.2rem;
+}
+
+.profile-header h3 i {
+    color: var(--primary-red);
+    margin-left: 8px;
+}
+
+.btn-edit {
+    padding: 6px 18px;
+    border-radius: 50px;
+    border: 2px solid var(--gray-200);
+    background: transparent;
+    color: var(--gray-500);
+    font-weight: 600;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+.btn-edit:hover {
+    border-color: var(--primary-red);
+    color: var(--primary-red);
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.info-row {
+    display: flex;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(17, 24, 39, 0.03);
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    width: 140px;
+    font-weight: 500;
+    color: var(--gray-500);
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+.info-label i {
+    color: var(--primary-red);
+    margin-left: 6px;
+    width: 18px;
+}
+
+.info-value {
+    color: var(--primary-dark);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* ===== Tabs ===== */
+.tab-content {
+    display: none;
+    animation: fadeUp 0.4s ease;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Section Header ===== */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.section-header h3 {
+    font-weight: 800;
+    color: var(--primary-dark);
+    font-size: 1.2rem;
+}
+
+.section-header h3 i {
+    color: var(--primary-red);
+    margin-left: 8px;
+}
+
+.section-count {
+    font-size: 0.85rem;
+    color: var(--gray-400);
+}
+
+.btn-new-ticket {
+    padding: 8px 20px;
+    border-radius: 50px;
+    border: none;
+    background: var(--primary-red);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+.btn-new-ticket:hover {
+    background: var(--primary-red-dark);
+    transform: translateY(-2px);
+}
+
+/* ===== Orders List ===== */
+.orders-list,
+.tickets-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.order-item {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 18px 22px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(156, 42, 42, 0.04);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    transition: all 0.3s ease;
+}
+
+.order-item:hover {
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary-red);
+}
+
+.order-info h6 {
+    font-weight: 700;
+    color: var(--primary-dark);
+    margin-bottom: 2px;
+}
+
+.order-info p {
+    color: var(--gray-400);
+    font-size: 0.8rem;
+    margin-bottom: 0;
+}
+
+.order-status {
+    padding: 4px 14px;
+    border-radius: 50px;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.order-status.delivered {
+    background: rgba(74, 222, 128, 0.12);
+    color: #16a34a;
+}
+
+.order-status.pending {
+    background: rgba(245, 158, 11, 0.12);
+    color: #f59e0b;
+}
+
+.order-status.processing {
+    background: rgba(59, 130, 246, 0.12);
+    color: #3b82f6;
+}
+
+.order-price {
+    font-weight: 800;
+    color: var(--primary-red);
+}
+
+/* ===== Ticket Item ===== */
+.ticket-item {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 18px 22px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(156, 42, 42, 0.04);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    transition: all 0.3s ease;
+}
+
+.ticket-item:hover {
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary-red);
+}
+
+.ticket-info h6 {
+    font-weight: 700;
+    color: var(--primary-dark);
+    margin-bottom: 2px;
+}
+
+.ticket-info p {
+    color: var(--gray-400);
+    font-size: 0.8rem;
+    margin-bottom: 0;
+}
+
+.ticket-status {
+    padding: 4px 14px;
+    border-radius: 50px;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.ticket-status.open {
+    background: rgba(74, 222, 128, 0.12);
+    color: #16a34a;
+}
+
+.ticket-status.closed {
+    background: rgba(107, 114, 128, 0.12);
+    color: var(--gray-500);
+}
+
+.ticket-status.waiting {
+    background: rgba(245, 158, 11, 0.12);
+    color: #f59e0b;
+}
+
+/* ===== Empty State ===== */
+.empty-state {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.empty-state i {
+    font-size: 3rem;
+    color: var(--gray-300);
+    margin-bottom: 12px;
+}
+
+.empty-state p {
+    color: var(--gray-400);
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+}
+
+.empty-state .btn-shop {
+    display: inline-block;
+    padding: 10px 32px;
+    border-radius: 50px;
+    background: var(--primary-red);
+    color: var(--white);
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.empty-state .btn-shop:hover {
+    background: var(--primary-red-dark);
+    transform: translateY(-2px);
+}
+
+/* ===== Wishlist Grid ===== */
+.wishlist-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.wishlist-item {
+    background: var(--white);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(156, 42, 42, 0.04);
+    transition: all 0.3s ease;
+}
+
+.wishlist-item:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-red);
+}
+
+.wishlist-item img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.wishlist-item .wishlist-body {
+    padding: 14px 16px 16px;
+}
+
+.wishlist-item .wishlist-body h6 {
+    font-weight: 700;
+    color: var(--primary-dark);
+    margin-bottom: 2px;
+    font-size: 0.95rem;
+}
+
+.wishlist-item .wishlist-body .price {
+    font-weight: 800;
+    color: var(--primary-red);
+    font-size: 0.9rem;
+}
+
+.wishlist-item .wishlist-body .remove-btn {
+    border: none;
+    background: transparent;
+    color: var(--gray-400);
+    cursor: pointer;
+    transition: color 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.wishlist-item .wishlist-body .remove-btn:hover {
+    color: #dc2626;
+}
+
+/* ===== Settings ===== */
+.settings-card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 28px 32px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid rgba(156, 42, 42, 0.04);
+}
+
+.setting-group {
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(17, 24, 39, 0.04);
+}
+
+.setting-group:last-child {
+    border-bottom: none;
+}
+
+.setting-group h4 {
+    font-weight: 700;
+    color: var(--primary-dark);
+    font-size: 1rem;
+    margin-bottom: 12px;
+}
+
+.setting-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+}
+
+.setting-form input {
+    padding: 10px 14px;
+    border: 2px solid var(--gray-200);
+    border-radius: 12px;
+    font-family: 'Vazirmatn', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.setting-form input:focus {
+    outline: none;
+    border-color: var(--primary-red);
+    box-shadow: 0 0 0 4px rgba(156, 42, 42, 0.06);
+}
+
+.btn-save {
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    background: var(--primary-red);
+    color: var(--white);
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+.btn-save:hover {
+    background: var(--primary-red-dark);
+    transform: translateY(-2px);
+}
+
+/* ===== Toggle Switch ===== */
+.toggle-switch {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    padding: 6px 0;
+}
+
+.toggle-switch input {
+    display: none;
+}
+
+.toggle-slider {
+    width: 44px;
+    height: 24px;
+    background: var(--gray-300);
+    border-radius: 50px;
+    position: relative;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.toggle-slider::after {
+    content: '';
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    width: 20px;
+    height: 20px;
+    background: var(--white);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.toggle-switch input:checked + .toggle-slider {
+    background: var(--primary-red);
+}
+
+.toggle-switch input:checked + .toggle-slider::after {
+    right: 22px;
+}
+
+.toggle-label {
+    font-size: 0.9rem;
+    color: var(--gray-600);
+}
+
+/* ============================================ */
+/* RESPONSIVE */
+/* ============================================ */
+@media (max-width: 992px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .wishlist-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .dashboard-sidebar {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-main {
+        padding: 20px 0 40px;
+    }
+    .welcome-hero h1 {
+        font-size: 1.4rem;
+    }
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+    .stat-card {
+        padding: 14px 12px;
+    }
+    .stat-number {
+        font-size: 1.1rem;
+    }
+    .profile-card {
+        padding: 18px 16px;
+    }
+    .info-row {
+        flex-direction: column;
+        gap: 2px;
+    }
+    .info-label {
+        width: 100%;
+        font-size: 0.8rem;
+    }
+    .wishlist-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+    .wishlist-item img {
+        height: 120px;
+    }
+    .settings-card {
+        padding: 18px 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+    .stat-card {
+        padding: 12px 10px;
+        gap: 10px;
+    }
+    .stat-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+    .stat-number {
+        font-size: 1rem;
+    }
+    .wishlist-grid {
+        grid-template-columns: 1fr;
+    }
+    .profile-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .order-item,
+    .ticket-item {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: right;
+    }
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .welcome-hero {
+        padding: 20px 18px;
+    }
+    .welcome-hero h1 {
+        font-size: 1.2rem;
+    }
+}
+  </style>
+
+</head>
+<body>
+
+<!-- ============================================ -->
+<!-- TOPBAR -->
+<!-- ============================================ -->
+<div class="topbar">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-4 col-md-5 d-none d-md-block">
+                <div class="topbar-slogan">
+                    <i class="fas fa-rug text-warning ms-2"></i>
+                    <span>«هر گام، یک اثر هنری است»</span>
+                </div>
+            </div>
+            <div class="col-lg-5 col-md-7 d-none d-md-block">
+                <div class="topbar-info d-flex justify-content-end justify-content-lg-center gap-4">
+                    <span>
+                        <i class="fas fa-phone-alt text-warning"></i> 
+                        <a href="tel:9372108005">۹۳۷۲۱۰۸۰۰۵</a>
+                    </span>
+                    <span>
+                        <i class="fas fa-envelope text-warning"></i> 
+                        <a href="mailto:AzarYazdan@gmail.com">AzarYazdan@gmail.com</a>
+                    </span>
+                </div>
+            </div>
+            <div class="col-lg-3 col-12">
+                <div class="topbar-social d-flex justify-content-lg-end justify-content-center gap-2">
+                    <a href="#" aria-label="اینستاگرام"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="تلگرام"><i class="fab fa-telegram-plane"></i></a>
+                    <a href="#" aria-label="واتساپ"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" aria-label="نامه"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ============================================ -->
+<!-- HEADER / NAVBAR -->
+<!-- ============================================ -->
+<header class="main-header">
+    <div class="container">
+        <nav class="navbar py-2">
+            <div class="navbar-inner">
+                
+                <!-- ===== سمت چپ: همبرگر (موبایل) ===== -->
+                <div class="navbar-left">
+                    <button class="hamburger-btn" type="button" onclick="toggleSideMenu()">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+
+                <!-- ===== وسط: لوگو ===== -->
+                <div class="navbar-center">
+                    <a class="navbar-brand logo" href="index.html">
+                        <img src="../image/domingo_1778753206621.webp" alt="تب فرش" />
+                    </a>
+                </div>
+
+                <!-- ===== ناوبری دسکتاپ (وسط) ===== -->
+                <div class="desktop-nav">
+                    <ul class="menu">
+                        <li><a href="index.html" >خانه</a></li>
+
+
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="contact.html" class="">تماس با ما</a></li>
+                        <li><a href="products.html">محصولات</a></li>
+                    </ul>
+                </div>
+
+                <!-- ===== سمت راست: آیکون‌ها ===== -->
+                <div class="navbar-right">
+                    <button class="header-btn" onclick="goToProducts()" title="جستجو">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="header-btn" onclick="openModal('authModal')" title="ورود / ثبت نام">
+                        <i class="fas fa-user"></i>
+                    </button>
+                    <button class="header-btn" onclick="openModal('cartModal')" title="سبد خرید">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="badge">0</span>
+                    </button>
+                </div>
+
+            </div>
+        </nav>
+    </div>
+</header>
+
+<!-- ============================================ -->
+<!-- OVERLAY -->
+<!-- ============================================ -->
+<div id="sideOverlay" onclick="closeSideMenu()"></div>
+
+<!-- ============================================ -->
+<!-- SIDEBAR -->
+<!-- ============================================ -->
+<aside id="sidePanel" aria-hidden="true">
+    <button class="panel-close-btn" onclick="closeSideMenu()">
+        <i class="fas fa-times"></i>
+    </button>
+    <ul class="menu">
+        <li><a href="index.html" >خانه</a></li>
+
+
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="contact.html" class="">تماس با ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+    </ul>
+</aside>
+
+<div class="modal fade" id="chatModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white border-0">
+                <div class="d-flex align-items-center gap-2">
+                    <div class="bg-white rounded-circle p-2">
+                        <i class="fas fa-headset text-danger"></i>
+                    </div>
+                    <div>
+                        <h5 class="modal-title fw-bold">پشتیبانی آنلاین</h5>
+                        <small class="text-white-50">پاسخگویی سریع</small>
+                    </div>
+                </div>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-0">
+                <!-- Chat Messages -->
+                <div id="chatMessages" class="p-3" style="height: 350px; overflow-y: auto; background: #f8f9fa;">
+                    <div class="d-flex mb-3">
+                        <div class="bg-white p-3 rounded-3 shadow-sm" style="max-width: 75%; border-right: 3px solid var(--primary-red);">
+                            <div class="d-flex align-items-center gap-2 mb-1">
+                                <span class="badge bg-danger">پشتیبان</span>
+                                <small class="text-muted">۱۰:۳۰</small>
+                            </div>
+                            <p class="mb-0">سلام! چطور می‌توانم به شما کمک کنم؟</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-3 justify-content-end">
+                        <div class="bg-danger text-white p-3 rounded-3 shadow-sm" style="max-width: 75%; border-left: 3px solid #7a2020;">
+                            <div class="d-flex align-items-center gap-2 mb-1 justify-content-end">
+                                <small class="text-white-50">۱۰:۳۲</small>
+                                <span class="badge bg-light text-dark">شما</span>
+                            </div>
+                            <p class="mb-0">سلام، قیمت فرش ابریشمی چقدر است؟</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-3">
+                        <div class="bg-white p-3 rounded-3 shadow-sm" style="max-width: 75%; border-right: 3px solid var(--primary-red);">
+                            <div class="d-flex align-items-center gap-2 mb-1">
+                                <span class="badge bg-danger">پشتیبان</span>
+                                <small class="text-muted">۱۰:۳۳</small>
+                            </div>
+                            <p class="mb-0">فرش‌های ابریشمی ما از ۱۲ میلیون تومان شروع می‌شوند. <br />آیا می‌خواهید محصولات را ببینید؟</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Chat Input -->
+                <div class="p-3 border-top bg-white">
+                    <div class="d-flex gap-2">
+                        <input type="text" id="chatInput" class="form-control" placeholder="پیام خود را بنویسید..." 
+                               onkeypress="if(event.key === 'Enter') sendChatMessage()" />
+                        <button class="btn btn-danger px-4" onclick="sendChatMessage()">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <div class="d-flex gap-2 mt-2 flex-nowrap">
+                        <button class="btn btn-sm btn-outline-secondary" onclick="quickReply('قیمت')">قیمت</button>
+                        <button class="btn btn-sm btn-outline-secondary" onclick="quickReply('محصولات')">محصولات</button>
+                        <button class="btn btn-sm btn-outline-secondary" onclick="quickReply('ارسال')">ارسال</button>
+                        <button class="btn btn-sm btn-outline-secondary" onclick="quickReply('تخفیف')">تخفیف</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ============================================ -->
+<!-- OVERLAY -->
+ 
+<!-- ============================================ -->
+<div id="sideOverlay" onclick="closeSideMenu()"></div>
+
+<!-- ============================================ -->
+<!-- SIDEBAR -->
+<!-- ============================================ -->
+<aside id="sidePanel" aria-hidden="true">
+    <button class="panel-close-btn" onclick="closeSideMenu()">
+        <i class="fas fa-times"></i>
+    </button>
+    <ul class="menu">
+        <li><a href="index.html" >خانه</a></li>
+
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="contact.html" class="active">تماس با ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+    </ul>
+</aside>
+    <!-- main -->
+<!-- ________________________________________________________________ -->
+ 
+<!-- ============================================ -->
+<!-- DASHBOARD CONTENT -->
+<!-- ============================================ -->
+
+<section class="dashboard-main mt-5">
+    <div class="container-fluid mt-lg-5">
+        <div class="row g-4 mt-lg-4">
+            
+            <!-- ===== SIDEBAR ===== -->
+            <div class="col-lg-3 col-md-4">
+                <div class="dashboard-sidebar">
+                    <!-- User Card -->
+                    <div class="user-card">
+                        <div class="user-avatar">
+                            <span id="avatarLetter">م</span>
+                        </div>
+                        <h4 id="userNameDisplay">مهمان</h4>
+                        <p id="userEmailDisplay">-</p>
+                        <div class="user-badge">
+                            <i class="fas fa-check-circle"></i> فعال
+                        </div>
+                    </div>
+
+                    <!-- Menu -->
+                    <nav class="dashboard-menu">
+                        <a href="#profile" class="active" onclick="switchTab('profile')">
+                            <i class="fas fa-user"></i>
+                            <span>پروفایل</span>
+                        </a>
+                        <a href="#orders" onclick="switchTab('orders')">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>سفارش‌ها</span>
+                            <span class="badge-count" id="ordersBadge">۰</span>
+                        </a>
+                        <a href="#tickets" onclick="switchTab('tickets')">
+                            <i class="fas fa-ticket-alt"></i>
+                            <span>تیکت‌ها</span>
+                            <span class="badge-count" id="ticketsBadge">۰</span>
+                        </a>
+                        <a href="#wishlist" onclick="switchTab('wishlist')">
+                            <i class="fas fa-heart"></i>
+                            <span>علاقه‌مندی‌ها</span>
+                        </a>
+                        <a href="#settings" onclick="switchTab('settings')">
+                            <i class="fas fa-cog"></i>
+                            <span>تنظیمات</span>
+                        </a>
+                    </nav>
+
+                    <button class="logout-btn" onclick="logoutUser()">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span>خروج از حساب</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- ===== MAIN CONTENT ===== -->
+            <div class="col-lg-9 col-md-8">
+                
+                <!-- ===== Tab: Profile ===== -->
+                <div class="tab-content active" id="tab-profile">
+                    <!-- Welcome Hero -->
+                    <div class="welcome-hero">
+                        <h1>خوش آمدی، <span id="welcomeName">کاربر عزیز</span> 👋</h1>
+                        <p>از اینجا می‌توانید اطلاعات خود را مدیریت کنید، سفارش‌ها را پیگیری کنید و با پشتیبانی ارتباط داشته باشید.</p>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fas fa-shopping-bag"></i></div>
+                            <div class="stat-info">
+                                <span class="stat-number" id="statOrders">۰</span>
+                                <span class="stat-label">سفارش‌ها</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fas fa-ticket-alt"></i></div>
+                            <div class="stat-info">
+                                <span class="stat-number" id="statTickets">۰</span>
+                                <span class="stat-label">تیکت‌ها</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fas fa-heart"></i></div>
+                            <div class="stat-info">
+                                <span class="stat-number" id="statWishlist">۰</span>
+                                <span class="stat-label">علاقه‌مندی</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+                            <div class="stat-info">
+                                <span class="stat-number" id="statMemberDays">۰</span>
+                                <span class="stat-label">روز عضویت</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Profile Info -->
+                    <div class="profile-card">
+                        <div class="profile-header">
+                            <h3><i class="fas fa-user-edit"></i> اطلاعات حساب</h3>
+                            <button class="btn-edit" onclick="editProfile()">
+                                <i class="fas fa-pen"></i> ویرایش
+                            </button>
+                        </div>
+                        <div class="profile-info">
+                            <div class="info-row">
+                                <span class="info-label"><i class="fas fa-user"></i> نام کامل</span>
+                                <span class="info-value" id="profileName">-</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-label"><i class="fas fa-envelope"></i> ایمیل</span>
+                                <span class="info-value" id="profileEmail">-</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-label"><i class="fas fa-phone"></i> شماره موبایل</span>
+                                <span class="info-value" id="profilePhone">-</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-label"><i class="fas fa-map-marker-alt"></i> آدرس</span>
+                                <span class="info-value" id="profileAddress">-</span>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-label"><i class="fas fa-calendar-alt"></i> تاریخ عضویت</span>
+                                <span class="info-value" id="profileDate">-</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== Tab: Orders ===== -->
+                <div class="tab-content" id="tab-orders">
+                    <div class="section-header">
+                        <h3><i class="fas fa-shopping-bag"></i> سفارش‌های من</h3>
+                        <span class="section-count" id="ordersCountLabel">۰ سفارش</span>
+                    </div>
+                    <div class="orders-list" id="ordersList">
+                        <div class="empty-state">
+                            <i class="fas fa-shopping-bag"></i>
+                            <p>هنوز سفارشی ثبت نکرده‌اید</p>
+                            <a href="products.html" class="btn-shop">شروع خرید</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== Tab: Tickets ===== -->
+                <div class="tab-content" id="tab-tickets">
+                    <div class="section-header">
+                        <h3><i class="fas fa-ticket-alt"></i> تیکت‌های پشتیبانی</h3>
+                        <button class="btn-new-ticket" onclick="newTicket()">
+                            <i class="fas fa-plus"></i> تیکت جدید
+                        </button>
+                    </div>
+                    <div class="tickets-list" id="ticketsList">
+                        <div class="empty-state">
+                            <i class="fas fa-ticket-alt"></i>
+                            <p>هیچ تیکتی ثبت نشده است</p>
+                            <button class="btn-new-ticket" onclick="newTicket()">ثبت تیکت جدید</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== Tab: Wishlist ===== -->
+                <div class="tab-content" id="tab-wishlist">
+                    <div class="section-header">
+                        <h3><i class="fas fa-heart"></i> علاقه‌مندی‌ها</h3>
+                        <span class="section-count" id="wishlistCount">۰ محصول</span>
+                    </div>
+                    <div class="wishlist-grid" id="wishlistGrid">
+                        <div class="empty-state">
+                            <i class="fas fa-heart"></i>
+                            <p>هیچ محصولی در لیست علاقه‌مندی شما نیست</p>
+                            <a href="products.html" class="btn-shop">مشاهده محصولات</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== Tab: Settings ===== -->
+                <div class="tab-content" id="tab-settings">
+                    <div class="section-header">
+                        <h3><i class="fas fa-cog"></i> تنظیمات</h3>
+                    </div>
+                    <div class="settings-card">
+                        <div class="setting-group">
+                            <h4>تغییر رمز عبور</h4>
+                            <div class="setting-form">
+                                <input type="password" placeholder="رمز عبور فعلی" />
+                                <input type="password" placeholder="رمز عبور جدید" />
+                                <input type="password" placeholder="تکرار رمز عبور جدید" />
+                                <button class="btn-save">ذخیره تغییرات</button>
+                            </div>
+                        </div>
+                        <div class="setting-group">
+                            <h4>تنظیمات اعلان‌ها</h4>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked />
+                                <span class="toggle-slider"></span>
+                                <span class="toggle-label">دریافت ایمیل اطلاع‌رسانی</span>
+                            </label>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked />
+                                <span class="toggle-slider"></span>
+                                <span class="toggle-label">دریافت پیامک اطلاع‌رسانی</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+                  <div class="back-btn-container">
+
+    <button class="btn-back mt-4 " style="margin-left: -100px;" onclick="history.back()">
+    <i class="fas fa-arrow-right"></i>
+    <span>بازگشت</span>
+</button>
+  </div>
+    </div>
+
+    
+</section>
+
+<!-- ___________________________________________________________________ -->
+<!-- Footer -->
+<footer class="lux-footer row">
+  <div class="footer-bg">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="footer-inner d-flex row ">
+    <div class="footer-brand col-12 col-sm-5 col-lg-3 order-sm-1 order-lg-1 text-center text-lg-end">
+      <h2>فرش و تابلوفرش اصیل</h2>
+      <p>
+        زیبایی خانه با انتخابی اصیل معنا پیدا می‌کند.  
+        ما با ارائه فرش‌ها و تابلوفرش‌های خاص، خانه شما را گرم‌تر و چشم‌نوازتر می‌کنیم.
+      </p>
+
+       <div class="footer-social d-flex justify-content-center justify-content-lg-start">
+        <a href="#"><img src="../icon/bxl-facebok.svg" alt=""><i class="fab fa-instagram"></i></a>
+        <a href="#"><img src="../icon/bxl-instgram (1).svg" alt=""><i class="fab fa-telegram-plane"></i></a>
+        <a href="#"><img src="../icon/bxl-telgram.svg" alt=""><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><img src="../icon/bxl-whtsapp.svg" alt=""><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-links col-12 col-sm-5 col-lg-2 order-sm-3 order-lg-2 text-center text-lg-end">
+      <h3>دسترسی سریع</h3>
+      <ul>
+        <li>
+          <a href="index.html">خانه <span class="arrow">→</span></a>
+        </li>
+        <li>
+          <a href="products.html">محصولات <span class="arrow">→</span></a>
+        </li>
+        <li>
+          <a href="blog.html">وبلاگ <span class="arrow">→</span></a>
+        </li>
+        <li>
+          <a href="about.html">درباره ما <span class="arrow">→</span></a>
+        </li>
+        <li>
+          <a href="contact.html">تماس با ما <span class="arrow">→</span></a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="footer-links col-12 col-sm-5 col-lg-2 order-sm-4 order-lg-3 text-center text-lg-end ">
+      <h3>خدمات ما</h3>
+      <ul>
+        <li><a href="#">مشاوره خرید <span class="arrow">→</span></a></li>
+        <li><a href="#">انتخاب فرش مناسب <span class="arrow">→</span></a></li>
+        <li><a href="#">تابلوفرش سفارشی <span class="arrow">→</span></a></li>
+        <li><a href="#">ارسال سریع <span class="arrow">→</span></a></li>
+        <li><a href="#">پشتیبانی مشتریان <span class="arrow">→</span></a></li>
+      </ul>
+    </div>
+
+    <div class="footer-news col-12 col-sm-5 col-lg-3 order-sm-2 order-lg-4 text-center text-lg-end">
+      <h3>خبرنامه</h3>
+      <p>برای دریافت جدیدترین محصولات و پیشنهادهای ویژه، ایمیل خود را ثبت کنید.</p>
+      <form class="newsletter-form d-flex justify-content-center justify-content-lg-start">
+        <input type="email" placeholder="ایمیل شما">
+        <button type="submit">عضویت</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 - تمامی حقوق برای فرش و تابلوفرش اصیل محفوظ است.</p>
+  </div>
+</footer>
+
+    <!-- ============================================ -->
+    <!-- FIXED BUTTONS -->
+    <!-- ============================================ -->
+<!-- ============================================ -->
+<!-- FIXED BUTTONS -->
+<!-- ============================================ -->
+
+<!-- دکمه رفتن به بالا -->
+<button class="fixed-btn-custom top-btn" onclick="scrollToTop()">
+    <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- دکمه چت آنلاین شناور -->
+<button class="fixed-btn-custom chat-btn" onclick="openModal('chatModal')" title="چت آنلاین">
+    <i class="fas fa-headset"></i>
+</button>
+
+<!-- دکمه چت آنلاین با استایل ویجت (اختیاری) -->
+<button class="contact-widget" style="border: none; cursor: pointer;">
+    <span class="widget-icon">
+        <i class="fas fa-headset"></i>
+    </span>
+    <span class="widget-text"><a href="contact.html">ارتباط با ما</a></span>
+</button>
+    
+    <!-- ============================================ -->
+    <!-- MODALS -->
+    <!-- ============================================ -->
+    <!-- Auth Modal -->
+
+<!-- AUTH MODAL - نسخه فشرده و بدون اسکرول -->
+<!-- ============================================ -->
+<div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-md">
+        <div class="modal-content auth-modal-compact">
+            
+            <!-- دکمه بستن -->
+            <button type="button" class="auth-close-compact" data-bs-dismiss="modal">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <!-- محتوای اصلی -->
+            <div class="auth-modal-compact-body">
+                
+                <!-- لوگو و عنوان -->
+                <div class="auth-header-compact">
+                    <img src="../image/domingo_1778753206621.webp" alt="تب فرش" class="auth-logo-compact" />
+                    <h2>خوش آمدید</h2>
+                    <p>وارد حساب خود شوید یا ثبت نام کنید</p>
+                </div>
+
+                <!-- تب‌ها -->
+                <div class="auth-tabs-compact">
+                    <button class="auth-tab-compact active" data-tab="login" onclick="switchAuthTabCompact('login')">
+                        <span class="tab-icon"><i class="fas fa-sign-in-alt"></i></span>
+                        ورود
+                    </button>
+                    <button class="auth-tab-compact" data-tab="register" onclick="switchAuthTabCompact('register')">
+                        <span class="tab-icon"><i class="fas fa-user-plus"></i></span>
+                        ثبت نام
+                    </button>
+                    <span class="auth-tab-slider-compact"></span>
+                </div>
+
+                <!-- ===== فرم ورود ===== -->
+                <div class="auth-form-compact active" id="loginFormCompact">
+                    <form onsubmit="handleLoginCompact(event); return false;">
+                        <div class="auth-field-compact">
+                            <div class="auth-field-input-compact ">
+                                <i class="fas fa-envelope "></i>
+                                <input type="text" placeholder="ایمیل یا شماره موبایل" required />
+                            </div>
+                        </div>
+
+                        <div class="auth-field-compact">
+                            <div class="auth-field-input-compact">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" placeholder="رمز عبور" required id="loginPassCompact" />
+                                <button type="button" class="auth-eye-compact" onclick="togglePassCompact('loginPassCompact', this)">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="auth-options-compact">
+                            <label class="auth-check-compact">
+                                <input type="checkbox" checked />
+                                <span class="checkmark-compact"></span>
+                                مرا به خاطر بسپار
+                            </label>
+                            <a href="#" class="auth-forgot-compact">فراموشی رمز</a>
+                        </div>
+
+                        <button type="submit" class="auth-btn-compact login-btn-compact">
+                            <span>ورود</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </form>
+
+                    <div class="auth-divider-compact">
+                        <span>یا</span>
+                    </div>
+
+                    <div class="auth-social-compact">
+                        <button type="button" class="social-btn-compact google">
+                            <i class="fab fa-google"></i> گوگل
+                        </button>
+                        <button type="button" class="social-btn-compact telegram">
+                            <i class="fab fa-telegram"></i> تلگرام
+                        </button>
+                    </div>
+                </div>
+
+                <!-- ===== فرم ثبت نام - فشرده ===== -->
+                <div class="auth-form-compact" id="registerFormCompact">
+                    <form onsubmit="handleRegisterCompact(event); return false;">
+                        <!-- ردیف اول: نام و نام خانوادگی -->
+                        <div class="auth-row-compact">
+                            <div class="auth-field-compact half">
+                                <div class="auth-field-input-compact">
+                                    <i class="fas fa-user"></i>
+                                    <input type="text" placeholder="نام" required />
+                                </div>
+                            </div>
+                            <div class="auth-field-compact half">
+                                <div class="auth-field-input-compact">
+                                    <i class="fas fa-user"></i>
+                                    <input type="text" placeholder="نام خانوادگی" required />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ردیف دوم: ایمیل و موبایل -->
+                        <div class="auth-row-compact">
+                            <div class="auth-field-compact half">
+                                <div class="auth-field-input-compact">
+                                    <i class="fas fa-envelope"></i>
+                                    <input type="email" placeholder="ایمیل" required />
+                                </div>
+                            </div>
+                            <div class="auth-field-compact half">
+                                <div class="auth-field-input-compact">
+                                    <i class="fas fa-phone"></i>
+                                    <input type="tel" placeholder="موبایل" required />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ردیف سوم: رمز و تکرار رمز -->
+                        <div class="auth-row-compact">
+                            <div class="auth-field-compact half">
+                                <div class="auth-field-input-compact">
+                                    <i class="fas fa-lock"></i>
+                                    <input type="password" placeholder="رمز عبور" required id="registerPassCompact" />
+                                    <button type="button" class="auth-eye-compact" onclick="togglePassCompact('registerPassCompact', this)">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="auth-field-compact half">
+                                <div class="auth-field-input-compact">
+                                    <i class="fas fa-check-circle"></i>
+                                    <input type="password" placeholder="تکرار رمز" required id="registerPassConfirmCompact" />
+                                    <button type="button" class="auth-eye-compact" onclick="togglePassCompact('registerPassConfirmCompact', this)">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- کپچا -->
+                        <div class="auth-captcha-compact">
+                            <div class="captcha-box-compact">
+                                <span class="captcha-code-compact" id="captchaCodeCompact">A7KX2B</span>
+                                <button type="button" class="captcha-refresh-compact" onclick="refreshCaptchaCompact()">
+                                    <i class="fas fa-sync-alt"></i>
+                                </button>
+                            </div>
+                            <div class="captcha-input-compact">
+                                <i class="fas fa-shield-alt"></i>
+                                <input type="text" placeholder="کد امنیتی" required id="captchaInputCompact" />
+                            </div>
+                        </div>
+
+                        <div class="auth-options-compact">
+                            <label class="auth-check-compact">
+                                <input type="checkbox" required />
+                                <span class="checkmark-compact"></span>
+                                <span class="terms-text-compact">شرایط را <a href="#">می‌پذیرم</a></span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="auth-btn-compact register-btn-compact">
+                            <span>ثبت نام</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- Cart Modal -->
+
+<!-- SHOPPING CART MODAL - نسخه بهینه -->
+<!-- ============================================ -->
+<div class="modal fade" id="cartModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-md">
+        <div class="modal-content cart-modal-content">
+            <!-- هدر مودال -->
+            <div class="modal-header cart-modal-header">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="cart-header-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count-badge" id="cartTotalItems">۳</span>
+                    </div>
+                    <div>
+                        <h5 class="modal-title fw-bold">سبد خرید</h5>
+                        <small class="text-muted">محصولات انتخاب شده</small>
+                    </div>
+                </div>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+
+            <!-- لیست محصولات (با ارتفاع محدود) -->
+            <div class="modal-body cart-modal-body">
+                <div class="cart-items-wrapper">
+                    <!-- محصول ۱ -->
+                    <div class="cart-item" data-product-id="1">
+                        <div class="cart-item-image">
+                            <img src="../image/Persian-rug-ideas-5-1.webp" alt="فرش دستباف" />
+                            <span class="cart-item-badge">تخفیف</span>
+                        </div>
+                        <div class="cart-item-details">
+                            <h6 class="cart-item-title">فرش دستباف سنتی</h6>
+                            <div class="cart-item-meta">
+                                <span class="cart-item-category">فرش دستباف</span>
+                                <span class="cart-item-code">FR-۱۰۲۴</span>
+                            </div>
+                            <div class="cart-item-price">
+                                <span class="current-price">۸,۵۰۰,۰۰۰</span>
+                                <span class="old-price">۹,۲۰۰,۰۰۰</span>
+                                <span class="discount-badge">-۷٪</span>
+                            </div>
+                        </div>
+                        <div class="cart-item-actions">
+                            <div class="quantity-control">
+                                <button class="qty-btn qty-minus" onclick="updateQuantity(this, -1)">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                                <input type="number" class="qty-input" value="۱" min="1" max="10" readonly />
+                                <button class="qty-btn qty-plus" onclick="updateQuantity(this, 1)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                            <button class="cart-remove-btn" onclick="removeItem(this)" title="حذف محصول">
+                                <i class="fas fa-trash-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- محصول ۲ -->
+                    <div class="cart-item" data-product-id="2">
+                        <div class="cart-item-image">
+                            <img src="../image/silk-design-carpet-model-4.jpg" alt="فرش ابریشمی" />
+                            <span class="cart-item-badge">ویژه</span>
+                        </div>
+                        <div class="cart-item-details">
+                            <h6 class="cart-item-title">فرش ابریشم لوکس</h6>
+                            <div class="cart-item-meta">
+                                <span class="cart-item-category">فرش ابریشمی</span>
+                                <span class="cart-item-code">FR-۲۰۳۴</span>
+                            </div>
+                            <div class="cart-item-price">
+                                <span class="current-price">۱۲,۲۰۰,۰۰۰</span>
+                                <span class="old-price">۱۴,۰۰۰,۰۰۰</span>
+                                <span class="discount-badge">-۱۳٪</span>
+                            </div>
+                        </div>
+                        <div class="cart-item-actions">
+                            <div class="quantity-control">
+                                <button class="qty-btn qty-minus" onclick="updateQuantity(this, -1)">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                                <input type="number" class="qty-input" value="۲" min="1" max="10" readonly />
+                                <button class="qty-btn qty-plus" onclick="updateQuantity(this, 1)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                            <button class="cart-remove-btn" onclick="removeItem(this)" title="حذف محصول">
+                                <i class="fas fa-trash-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- محصول ۳ -->
+                    <div class="cart-item" data-product-id="3">
+                        <div class="cart-item-image">
+                            <img src="../image/royal-red-carpet-model-6.jpg" alt="فرش سلطنتی" />
+                            <span class="cart-item-badge">پر فروش</span>
+                        </div>
+                        <div class="cart-item-details">
+                            <h6 class="cart-item-title">فرش نفیس سلطنتی</h6>
+                            <div class="cart-item-meta">
+                                <span class="cart-item-category">فرش سلطنتی</span>
+                                <span class="cart-item-code">FR-۳۰۵۶</span>
+                            </div>
+                            <div class="cart-item-price">
+                                <span class="current-price">۱۷,۱۰۰,۰۰۰</span>
+                                <span class="old-price">۱۹,۵۰۰,۰۰۰</span>
+                                <span class="discount-badge">-۱۲٪</span>
+                            </div>
+                        </div>
+                        <div class="cart-item-actions">
+                            <div class="quantity-control">
+                                <button class="qty-btn qty-minus" onclick="updateQuantity(this, -1)">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                                <input type="number" class="qty-input" value="۱" min="1" max="10" readonly />
+                                <button class="qty-btn qty-plus" onclick="updateQuantity(this, 1)">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                            <button class="cart-remove-btn" onclick="removeItem(this)" title="حذف محصول">
+                                <i class="fas fa-trash-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- خلاصه سبد خرید (ثابت در پایین) -->
+            <div class="modal-footer cart-modal-footer">
+                <div class="cart-summary">
+                    <div class="cart-summary-row">
+                        <span>جمع کل</span>
+                        <span id="cartSubtotal">۳۷,۸۰۰,۰۰۰</span>
+                    </div>
+                    <div class="cart-summary-row discount">
+                        <span>تخفیف</span>
+                        <span id="cartDiscount">-۴,۰۰۰,۰۰۰</span>
+                    </div>
+                    <div class="cart-summary-row delivery">
+                        <span>هزینه ارسال</span>
+                        <span id="cartDelivery">رایگان</span>
+                    </div>
+                    <div class="cart-summary-divider"></div>
+                    <div class="cart-summary-row total">
+                        <span>قابل پرداخت</span>
+                        <span id="cartTotal">۳۳,۸۰۰,۰۰۰</span>
+                    </div>
+                </div>
+
+                <div class="cart-actions w-100">
+                    <button class="btn cart-continue" data-bs-dismiss="modal">
+                        <i class="fas fa-arrow-right me-2"></i> ادامه خرید
+                    </button>
+                    <button class="btn cart-checkout" onclick="checkout()">
+                        <i class="fas fa-lock me-2"></i> پرداخت نهایی
+                        <span class="checkout-ripple"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- ============================================ -->
+    <!-- SCRIPTS -->
+    <!-- ============================================ -->
+    <script src="../bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+    <!-- <script src="../static js/landing.js"></script> -->
+    <script src="../static js/script.js"></script>
+    <script src="../static js/landing.js"></script>
+
+  <script>
+    // ============================================
+// DASHBOARD - توابع کامل
+// ============================================
+
+// ============================================
+// ۱. DATA - اطلاعات کاربر (نمونه)
+// ============================================
+const userData = {
+    name: 'مهدی کریمی',
+    email: 'mehdi.karimi@email.com',
+    phone: '۰۹۱۲۳۴۵۶۷۸۹',
+    address: 'تهران، خیابان ولیعصر، پلاک ۱۲۳، واحد ۵',
+    memberDate: '۱۴۰۳/۰۱/۱۵',
+    avatar: 'م'
+};
+
+const ordersData = [
+    {
+        id: 'ORD-۱۰۲۴',
+        date: '۱۴۰۵/۰۱/۲۰',
+        total: '۸,۵۰۰,۰۰۰',
+        status: 'delivered',
+        items: 3
+    },
+    {
+        id: 'ORD-۱۰۲۵',
+        date: '۱۴۰۵/۰۱/۱۸',
+        total: '۱۲,۲۰۰,۰۰۰',
+        status: 'processing',
+        items: 2
+    },
+    {
+        id: 'ORD-۱۰۲۶',
+        date: '۱۴۰۵/۰۱/۱۵',
+        total: '۷۸۰,۰۰۰',
+        status: 'pending',
+        items: 1
+    }
+];
+
+const ticketsData = [
+    {
+        id: 'TCK-۰۰۱',
+        subject: 'مشکل در ارسال سفارش',
+        date: '۱۴۰۵/۰۱/۱۹',
+        status: 'open'
+    },
+    {
+        id: 'TCK-۰۰۲',
+        subject: 'سوال در مورد کیفیت محصول',
+        date: '۱۴۰۵/۰۱/۱۶',
+        status: 'closed'
+    }
+];
+
+const wishlistData = [
+    { name: 'تابلو فرش منظره کوچه باغ', price: '۱,۸۰۰,۰۰۰', image: '../image/1283-newyork-street-handmade-carpet.jpg' },
+    { name: 'فرش دستباف سنتی', price: '۸,۵۰۰,۰۰۰', image: '../image/Persian-rug-ideas-5-1.webp' },
+    { name: 'تابلو فرش کلبه و رودخانه', price: '۱,۹۶۰,۰۰۰', image: '../image/1283-newyork-street-carpet-near1.jpg' }
+];
+
+// ============================================
+// ۲. نمایش اطلاعات کاربر
+// ============================================
+function loadUserProfile() {
+    document.getElementById('avatarLetter').textContent = userData.avatar;
+    document.getElementById('userNameDisplay').textContent = userData.name;
+    document.getElementById('userEmailDisplay').textContent = userData.email;
+    document.getElementById('welcomeName').textContent = userData.name;
+    document.getElementById('profileName').textContent = userData.name;
+    document.getElementById('profileEmail').textContent = userData.email;
+    document.getElementById('profilePhone').textContent = userData.phone;
+    document.getElementById('profileAddress').textContent = userData.address;
+    document.getElementById('profileDate').textContent = userData.memberDate;
+}
+
+// ============================================
+// ۳. نمایش آمار
+// ============================================
+function loadStats() {
+    document.getElementById('statOrders').textContent = ordersData.length;
+    document.getElementById('statTickets').textContent = ticketsData.length;
+    document.getElementById('statWishlist').textContent = wishlistData.length;
+    document.getElementById('ordersBadge').textContent = ordersData.length;
+    document.getElementById('ticketsBadge').textContent = ticketsData.length;
+    document.getElementById('ordersCountLabel').textContent = ordersData.length + ' سفارش';
+    document.getElementById('wishlistCount').textContent = wishlistData.length + ' محصول';
+}
+
+// ============================================
+// ۴. نمایش سفارش‌ها
+// ============================================
+function loadOrders() {
+    const container = document.getElementById('ordersList');
+    
+    if (ordersData.length === 0) {
+        container.innerHTML = `
+            <div class="empty-state">
+                <i class="fas fa-shopping-bag"></i>
+                <p>هنوز سفارشی ثبت نکرده‌اید</p>
+                <a href="products.html" class="btn-shop">شروع خرید</a>
+            </div>
+        `;
+        return;
+    }
+
+    container.innerHTML = ordersData.map(order => `
+        <div class="order-item">
+            <div class="order-info">
+                <h6>#${order.id}</h6>
+                <p>${order.date} • ${order.items} محصول</p>
+            </div>
+            <span class="order-status ${order.status}">${getStatusLabel(order.status)}</span>
+            <span class="order-price">${order.total} تومان</span>
+        </div>
+    `).join('');
+}
+
+function getStatusLabel(status) {
+    const labels = {
+        'delivered': 'تحویل شده',
+        'pending': 'در انتظار',
+        'processing': 'در حال پردازش'
+    };
+    return labels[status] || status;
+}
+
+// ============================================
+// ۵. نمایش تیکت‌ها
+// ============================================
+function loadTickets() {
+    const container = document.getElementById('ticketsList');
+    
+    if (ticketsData.length === 0) {
+        container.innerHTML = `
+            <div class="empty-state">
+                <i class="fas fa-ticket-alt"></i>
+                <p>هیچ تیکتی ثبت نشده است</p>
+                <button class="btn-new-ticket" onclick="newTicket()">ثبت تیکت جدید</button>
+            </div>
+        `;
+        return;
+    }
+
+    container.innerHTML = ticketsData.map(ticket => `
+        <div class="ticket-item">
+            <div class="ticket-info">
+                <h6>${ticket.subject}</h6>
+                <p>#${ticket.id} • ${ticket.date}</p>
+            </div>
+            <span class="ticket-status ${ticket.status}">${getTicketStatusLabel(ticket.status)}</span>
+        </div>
+    `).join('');
+}
+
+function getTicketStatusLabel(status) {
+    const labels = {
+        'open': 'باز',
+        'closed': 'بسته شده',
+        'waiting': 'در انتظار پاسخ'
+    };
+    return labels[status] || status;
+}
+
+// ============================================
+// ۶. نمایش علاقه‌مندی‌ها
+// ============================================
+function loadWishlist() {
+    const container = document.getElementById('wishlistGrid');
+    
+    if (wishlistData.length === 0) {
+        container.innerHTML = `
+            <div class="empty-state">
+                <i class="fas fa-heart"></i>
+                <p>هیچ محصولی در لیست علاقه‌مندی شما نیست</p>
+                <a href="products.html" class="btn-shop">مشاهده محصولات</a>
+            </div>
+        `;
+        return;
+    }
+
+    container.innerHTML = wishlistData.map((item, index) => `
+        <div class="wishlist-item">
+            <img src="${item.image}" alt="${item.name}" />
+            <div class="wishlist-body">
+                <h6>${item.name}</h6>
+                <div class="d-flex justify-content-between align-items-center mt-1">
+                    <span class="price">${item.price} تومان</span>
+                    <button class="remove-btn" onclick="removeWishlist(${index})" title="حذف">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    `).join('');
+}
+
+function removeWishlist(index) {
+    wishlistData.splice(index, 1);
+    loadWishlist();
+    loadStats();
+}
+
+// ============================================
+// ۷. تغییر تب
+// ============================================
+function switchTab(tab) {
+    // مخفی کردن همه تب‌ها
+    document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+    
+    // غیرفعال کردن همه لینک‌های منو
+    document.querySelectorAll('.dashboard-menu a').forEach(a => a.classList.remove('active'));
+    
+    // فعال کردن تب انتخاب شده
+    const targetTab = document.getElementById('tab-' + tab);
+    if (targetTab) targetTab.classList.add('active');
+    
+    // فعال کردن لینک منو
+    const targetLink = document.querySelector(`.dashboard-menu a[href="#${tab}"]`);
+    if (targetLink) targetLink.classList.add('active');
+}
+
+// ============================================
+// ۸. ویرایش پروفایل
+// ============================================
+function editProfile() {
+    const newName = prompt('نام کامل خود را وارد کنید:', userData.name);
+    if (newName) {
+        userData.name = newName;
+        loadUserProfile();
+    }
+}
+
+// ============================================
+// ۹. تیکت جدید
+// ============================================
+function newTicket() {
+    const subject = prompt('موضوع تیکت را وارد کنید:');
+    if (subject) {
+        ticketsData.push({
+            id: 'TCK-' + String(ticketsData.length + 1).padStart(3, '0'),
+            subject: subject,
+            date: new Date().toLocaleDateString('fa-IR'),
+            status: 'waiting'
+        });
+        loadTickets();
+        loadStats();
+        alert('✅ تیکت با موفقیت ثبت شد');
+    }
+}
+
+// ============================================
+// ۱۰. خروج از حساب
+// ============================================
+function logoutUser() {
+    if (confirm('آیا مطمئن هستید که می‌خواهید خارج شوید؟')) {
+        alert('✅ با موفقیت خارج شدید');
+        window.location.href = 'index.html';
+    }
+}
+
+// ============================================
+// ۱۱. راه‌اندازی اولیه
+// ============================================
+document.addEventListener('DOMContentLoaded', function() {
+    loadUserProfile();
+    loadStats();
+    loadOrders();
+    loadTickets();
+    loadWishlist();
+});
+  </script>
+
+</body>
+</html>
